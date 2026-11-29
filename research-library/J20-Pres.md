@@ -473,3 +473,9 @@ See [`Tmanch_CH7_open_questions.md`](Tmanch_CH7_open_questions.md) for the filin
 |---|---|---|---|---:|---:|---|
 | **J20-2026-157** | FY2026 | DFC reports one $139,260 political-risk insurance cash settlement. The Ukraine and political-violence cumulative tables both rise by one claim and the exact amount. | Cash reported; Ukraine and peril strongly inferred; payee and policy undisclosed | — | — | [Claims, attribution and limits](Tmanch_CH7_DFC_Ukraine_War_Risk_Source_Note.md) |
 | **J20-2026-158** | 2025-09-30 issuance; 2026-02-01 effective | DFC provided a $25 million contingent reinsurance facility to Kniazha VIG for an underlying policy portfolio of up to $100 million. | Issuance and effectiveness documented; no payment link to J20-2026-157 | — | — | [Facility sources](Tmanch_CH7_DFC_Ukraine_War_Risk_Source_Note.md) |
+
+## Trump-linked digital assets: treasury and market outcomes
+
+| ID | Date | Reconciled action or result | Evidence status | Russia benefit | Ukraine/allied cost | Source |
+|---|---|---|---|---:|---:|---|
+| **J20-2026-161** | 2026-11-27 transfers; Nov. 28 spot trading and issuer statement | A World Liberty multisig sent 16.588 million USDC and 2.5 million USD1 through Dolomite; World Liberty reported a treasury sale and debt paydown. Binance USD1/USDT traded as low as 0.94 before recovering near 1. | Successful deposits and venue-specific trades verified; issuer-stated debt changes not fully reconciled; no family payout or policy outcome established | — | — | [Transfers, market candles and scope](Tmanch_CH7_Nov28_WLFI_Dolomite_Source_Note.md) |
