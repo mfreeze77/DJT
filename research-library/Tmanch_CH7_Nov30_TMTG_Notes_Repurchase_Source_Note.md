@@ -1,0 +1,22 @@
+# November 30, 2026 — Trump Media convertible-note payoff and bitcoin-secured replacement financing
+
+**Ledger:** J20-2026-163. **Track:** TAE-REF01 → TAE-REF02 in [refinancing observations](research/tae_financing_2026/refinancing_observations.json). Distinct from [J20-2026-065 / TAE financing](Tmanch_CH7_Oct19_TAE_Financing_Source_Note.md), including the October 7 corporate advance.
+
+- [8-K, Item 7.01](https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/djt20261130_8k.htm) and [Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm#:~:text=no%20Notes%20remain%20outstanding): issuer confirms retirement of **$883.5 million** of remaining 0% convertible senior secured notes due May 29, 2028; **$0 of this issue remains**. This follows the separately reported [November 16 $100 million face-value repurchase at an undisclosed discount](https://www.sec.gov/Archives/edgar/data/1849635/000143774926037406/ex_1047428.htm); do not add the earlier tranche to the November 30 result.
+- Approximately **$450 million** in new **bitcoin-secured** financing. The company says its net proceeds went exclusively to this repurchase and the balance came from cash on hand. The [investor-relations release, p. 1](https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173705.pdf#page=1) specifies the cash included proceeds of bitcoin-related **securities** sales; the SEC exhibit ends that sentence at cash on hand. Versions are the same issuer, not independent corroboration. There is no disclosed spot-BTC sale, securities-sale amount, exact net financing proceeds or exact split of cash.
+- [EDGAR accession index](https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/0001437749-26-038459-index.htm) displays Items 1.01/1.02/2.03 in addition to 7.01/9.01, but the underlying 8-K headings are 7.01 and 9.01 and the substantive exhibit is the press release. Do not infer an executed agreement from header tags. The [issuer submissions feed](https://data.sec.gov/submissions/CIK0001849635.json) also lists a same-day Form 425. The lender, credit terms, pledged quantity, actual paying-agent deposit, allocation to noteholders, and release or repledge of specific old collateral are not disclosed in the 8-K package. Under the [May 7 indenture](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020967/ef20049966_ex4-1.htm), U.S. Bank Trust Company was the original trustee/collateral agent and initial paying agent, not an identified replacement lender.
+
+## Historical positions, not November recipients
+
+The [June 13, 2025 final prospectus, Selling Securityholders footnotes](https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm#:~:text=SELLING%20SECURITYHOLDERS) distinguishes PIPE shares from those underlying the notes. At the initial ratio of 28.8 shares per $1,000, four exact matches give $260 million of historical principal:
+
+| Historical seller | Footnote | Note-underlying shares | Implied principal |
+|---|---:|---:|---:|
+| Sculptor Special Funding, LP | 64 | 3,024,000 | $105,000,000 |
+| Atlas Macro Master Fund, Ltd. | 16 | 1,728,000 | $60,000,000 |
+| Alpine Partners (BVI), L.P. | 4 | 1,440,000 | $50,000,000 |
+| Tech Opportunities LLC | 67 | 1,296,000 | $45,000,000 |
+
+Footnote 61's 32,313 underlying shares for Saba Capital Income & Opportunities Fund II agree after fractional-share rounding with its separately filed April 30, 2026 $1.122 million position. Do not add positions across dates or infer payments, nationality of beneficial capital, or continuing holdings.
+
+**Implication:** Trump Media retired one debt issue but replaced part of it with collateralized financing, exposing it to an as-yet unnamed lender and undisclosed credit terms. Old noteholders as a class obtained settlement according to the issuer. There is no demonstrated TAE funding link, personal/family payment, beneficial capital nationality or policy benefit. Verify new credit terms and counterparties from an operative filing or agreement, and reconciliation from an agent or later issuer record.

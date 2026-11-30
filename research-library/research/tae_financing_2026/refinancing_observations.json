@@ -1,5 +1,5 @@
 {
-  "scope": "Prospective refinancing observations; separate issuer-reported November 16 repurchase as a balance update, not a November 30 settlement or a quantified cash-flow row",
+  "scope": "Dated prospective refinancing observations, the separate November 16 repurchase, and issuer-confirmed November 30 payoff and replacement financing. This is not a personal-receipt total.",
   "review_date": "2026-11-30",
   "observations": [
     {
@@ -96,7 +96,9 @@
           "review_date": "2026-11-30",
           "source": "https://data.sec.gov/submissions/CIK0001849635.json",
           "observation": "Post-16:00 UTC filing check found no issuer-reported election tally, agent deposit, settlement, financing or new balance; latest release concerning the instrument remains November 17.",
-          "limits": "Public filing absence at this check is not evidence of zero elections, zero payment or default."
+          "limits": "Public filing absence at this check is not evidence of zero elections, zero payment or default.",
+          "as_of_utc": "2026-11-30T17:29:00Z",
+          "superseded_by": "TAE-REF02"
         }
       ],
       "separate_disclosed_repurchase": {
@@ -109,11 +111,11 @@
         "cash_source_as_disclosed": "cash on hand",
         "price_basis": "undisclosed discount to par",
         "remaining_principal_immediately_after_usd_approx": 883500000,
-        "separate_november_30_holder_option_settlement_established": false,
         "seller_identity": null,
         "new_credit_or_collateral_release_established": false,
         "historical_receipt_total_eligible": false,
-        "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926037406/ex_1047428.htm"
+        "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926037406/ex_1047428.htm",
+        "separate_november_30_holder_option_settlement_established_as_of_november_17": false
       },
       "scheduled_repurchase_date": "2026-11-30",
       "timing_qualification": {
@@ -133,7 +135,8 @@
         "consummation_calendar_assumption": "Ten Business Days after November 30 under the standard New York banking calendar. Actual notice date and settlement remain unverified.",
         "actual_paying_agent_deposit_usd": null,
         "actual_elected_principal_usd": null,
-        "actual_post_option_principal_usd": null
+        "actual_post_option_principal_usd": null,
+        "status": "Pre-disclosure timing reconstruction; superseded by TAE-REF02 for the completed payoff and zero remaining balance only. Intraday settlement, elections and agent deposit remain unverified."
       },
       "historical_holder_observations": {
         "scope": "Dated fund-reported positions in TMTG's 0% senior secured convertible notes due May 29, 2028. Not TAE debt. Do not sum positions across dates or treat them as current holders, repurchase sellers, or payees.",
@@ -208,8 +211,89 @@
             "limits": "Market value only. Portfolio report may include pro rata indirect holdings; do not infer principal or payment."
           }
         ],
-        "november_holder_election_or_payment_join_established": false
+        "november_holder_election_or_payment_join_established": false,
+        "prospectus_baseline": {
+          "date": "2025-06-13",
+          "source": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm",
+          "scope": "Selling Securityholders, footnotes; note-underlying shares only, excluding PIPE stock. 28.8 note-underlying shares per $1,000 at the initial rate. Dated historical positions, not November allocations.",
+          "four_exact_positions_total_usd": 260000000,
+          "positions": [
+            {
+              "holder": "Sculptor Special Funding, LP",
+              "footnote": 64,
+              "note_underlying_shares": 3024000,
+              "derived_principal_usd": 105000000
+            },
+            {
+              "holder": "Atlas Macro Master Fund, Ltd.",
+              "footnote": 16,
+              "note_underlying_shares": 1728000,
+              "derived_principal_usd": 60000000
+            },
+            {
+              "holder": "Alpine Partners (BVI), L.P.",
+              "footnote": 4,
+              "note_underlying_shares": 1440000,
+              "derived_principal_usd": 50000000
+            },
+            {
+              "holder": "Tech Opportunities LLC",
+              "footnote": 67,
+              "note_underlying_shares": 1296000,
+              "derived_principal_usd": 45000000,
+              "manager_context": "Hudson Bay Capital Management LP had voting and investment power."
+            },
+            {
+              "holder": "Saba Capital Income & Opportunities Fund II",
+              "footnote": 61,
+              "note_underlying_shares": 32313,
+              "derived_principal_usd": null,
+              "caution": "Fractional-share rounding; consistent with separately reported April 2026 principal of $1,122,000; do not use shares to assign an exact June principal."
+            }
+          ]
+        }
       }
+    },
+    {
+      "observation_id": "TAE-REF02",
+      "type": "completed_note_repurchase_and_replacement_financing",
+      "issuer": "Trump Media & Technology Group Corp.",
+      "disclosure_date": "2026-11-30",
+      "sec_accepted_utc": "2026-11-30T21:19:43Z",
+      "old_note_cusip": "25400QAA3",
+      "principal_retired_usd": 883500000,
+      "remaining_principal_usd": 0,
+      "issuer_reported_payment_established": true,
+      "actual_new_financing_usd_approx": 450000000,
+      "new_financing_collateral_class": "bitcoin",
+      "new_financing_net_proceeds_used_for": "repurchase only",
+      "new_financing_net_proceeds_usd": null,
+      "exact_cash_on_hand_contribution_usd": null,
+      "actual_asset_sale_usd": null,
+      "spot_bitcoin_sale_established": false,
+      "issuer_ir_pdf_says_cash_included_bitcoin_related_securities_sale_proceeds": true,
+      "new_lender_identity": null,
+      "new_credit_terms": null,
+      "bitcoin_pledged_quantity": null,
+      "named_november_payees": null,
+      "actual_paying_agent_deposit_usd": null,
+      "tae_funding_trace_established": false,
+      "historical_receipt_total_eligible": false,
+      "national_benefit": "not established",
+      "joins": [
+        "TAE-REF01",
+        "J20-2026-065",
+        "J20-2026-163",
+        "CH7-TMTG-Q3-001"
+      ],
+      "sources": {
+        "form_8k": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/djt20261130_8k.htm",
+        "edgar_index": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/0001437749-26-038459-index.htm",
+        "sec_exhibit_99_1": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm",
+        "issuer_ir_pdf": "https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173705.pdf#page=1",
+        "historical_holder_prospectus": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm"
+      },
+      "limits": "Primary 8-K body has Items 7.01 and 9.01 despite additional EDGAR index tags, and only substantive Exhibit 99.1; no executed facility located. The SEC exhibit does not specify securities-sale proceeds. No settlement allocation, exact financing economics, release/repledge of specific old collateral, family transfer or TAE funding traced."
     }
   ],
   "no_cash_flow_total": true

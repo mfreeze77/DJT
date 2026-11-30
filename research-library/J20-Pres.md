@@ -480,6 +480,9 @@ See [`Tmanch_CH7_open_questions.md`](Tmanch_CH7_open_questions.md) for the filin
 |---|---|---|---|---:|---:|---|
 | **J20-2026-161** | 2026-11-27 transfers; Nov. 28 spot trading and issuer statement | A World Liberty multisig sent 16.588 million USDC and 2.5 million USD1 through Dolomite; World Liberty reported a treasury sale and debt paydown. Binance USD1/USDT traded as low as 0.94 before recovering near 1. | Successful deposits and venue-specific trades verified; issuer-stated debt changes not fully reconciled; no family payout or policy outcome established | — | — | [Transfers, market candles and scope](Tmanch_CH7_Nov28_WLFI_Dolomite_Source_Note.md) |
 
+| **J20-2026-163** | 2026-11-30 | Trump Media reports retirement of all $883.5 million of remaining 0% 2028 convertible notes, using net proceeds of approximately $450 million in new bitcoin-secured financing plus cash on hand. | Issuer confirms zero notes remain; no new lender, terms, collateral quantity or individual payees disclosed | — | — | [Filing, release variants and historical holders](Tmanch_CH7_Nov30_TMTG_Notes_Repurchase_Source_Note.md) |
+| **J20-2026-164** | 2026-11-30 18:07–18:16 UTC | A 13.948 million USD1 inflow attributed to World Liberty reached Dolomite Margin; two outgoing transfers cleared the available cash within 24 seconds. Later snapshot: zero liquid USD1 and approximately 91.48 million USD1 in lender balances. | Successful Ethereum receipts and archived balances verified; repayment and wallet attribution scoped | — | — | [Receipts, timestamps and block state](Tmanch_CH7_Nov30_Dolomite_Repayment_Source_Note.md) |
+
 ## Multilateral defence financing
 
 | ID | Date | Reconciled action or result | Evidence status | Russia benefit | Ukraine/allied cost | Source |
