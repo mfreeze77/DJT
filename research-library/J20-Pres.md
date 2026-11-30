@@ -479,3 +479,9 @@ See [`Tmanch_CH7_open_questions.md`](Tmanch_CH7_open_questions.md) for the filin
 | ID | Date | Reconciled action or result | Evidence status | Russia benefit | Ukraine/allied cost | Source |
 |---|---|---|---|---:|---:|---|
 | **J20-2026-161** | 2026-11-27 transfers; Nov. 28 spot trading and issuer statement | A World Liberty multisig sent 16.588 million USDC and 2.5 million USD1 through Dolomite; World Liberty reported a treasury sale and debt paydown. Binance USD1/USDT traded as low as 0.94 before recovering near 1. | Successful deposits and venue-specific trades verified; issuer-stated debt changes not fully reconciled; no family payout or policy outcome established | — | — | [Transfers, market candles and scope](Tmanch_CH7_Nov28_WLFI_Dolomite_Source_Note.md) |
+
+## Multilateral defence financing
+
+| ID | Date | Reconciled action or result | Evidence status | Russia benefit | Ukraine/allied cost | Source |
+|---|---|---|---|---:|---:|---|
+| **J20-2026-162** | 2026-11-30 | Ukraine and eight partners signed the DSRB founding Articles. €100 billion is authorised capital; Greece states €121 million in share capital payable over three years. | Signatures and Greek schedule verified; 2027 operation targeted after ratification; no Ukrainian loan or cash verified | — | — | [Signature and capital stages](Tmanch_CH7_Nov30_DSRB_Founding_Source_Note.md) |
