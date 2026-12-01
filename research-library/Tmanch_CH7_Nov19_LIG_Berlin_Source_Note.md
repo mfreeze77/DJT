@@ -51,6 +51,17 @@ JPMorgan describes MTS as outside the applicable OFAC blocked categories. The co
 
 **Separate Russian bank repayment.** [KMG's 2023 results](https://www.kmg.kz/en/press-center/press-releases/finrez-2023/) report that its Atyrau Refinery LLP fully repaid **RUB 42.371 billion**, including interest, to VTB Bank in December 2023. The KZT equivalent is not a second flow. This is separate Kazakh energy debt; the disclosures do not trace the KKO proceeds into that repayment or identify a U.S. payment leg.
 
+### Committee-reported receipts from Todd L. Boehly (separate from deal consideration)
+
+MAGA Inc. reported two receipts from Todd L. Boehly in original year-end filings, both $1 million on Schedule A, line 17, described by the committee as `NON-CONTRIBUTION`:
+
+| Reported receipt date | Amount | FEC source |
+|---|---:|---|
+| December 18, 2024 | USD 1,000,000 | [SA17.4153, PDF page 6](https://docquery.fec.gov/pdf/484/202501319752674484/202501319752674484.pdf#page=6) |
+| December 31, 2025 | USD 1,000,000 | [SA17.5172, PDF page 6](https://docquery.fec.gov/pdf/870/202601319808906870/202601319808906870.pdf#page=6) |
+
+Both name Boehly as an individual and give Eldridge Industries as his employer; that does not make Eldridge the reported payor. The 2024 entry predates [Lukoil’s October 2025 designation](https://home.treasury.gov/news/press-releases/sb0290). The 2025 entry is dated 16 days after [Reuters reported rejection of the previous Xtellus-led bid](https://www.reuters.com/business/us-treasury-rejects-xtellus-bid-russias-lukoil-assets-sources-say-2025-12-15/), not a confirmed date of the government decision itself. The repeated amounts, including the pre-designation comparator, provide no basis to infer either a deal-specific exchange or any official’s payment or decision. The November 2026 agreement remains contingent; neither receipt is Lukoil transaction consideration, DFC money, or an economic benefit attributable to sanctions policy. No values are added to the deal cash totals.
+
 ## Romania: Petrotel operating contracts disclosed November 19
 
 - [CONPET current report 24/2026](https://www.bvb.ro/infocont/infocont26/COTE_20261119163333_COTE-19-11-2026-RC-24-ASF-si-BVB-EN.pdf) reports contract BC LUK 250 with Petrotel Lukoil, estimated at RON 5,993,100 to transport imported crude from Oil Terminal to the refinery. The disclosed terms include advances for estimated quantities in ten-day periods and a separate RON 3.5 million guarantee. The term ends December 31, 2026, with automatic termination if GL 131K ceases to apply and no other OFAC authorization permits performance.
