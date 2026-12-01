@@ -1,6 +1,6 @@
 {
   "scope": "Dated prospective refinancing observations, the separate November 16 repurchase, and issuer-confirmed November 30 payoff and replacement financing. This is not a personal-receipt total.",
-  "review_date": "2026-11-30",
+  "review_date": "2026-12-01",
   "observations": [
     {
       "observation_id": "TAE-REF01",
@@ -293,7 +293,19 @@
         "issuer_ir_pdf": "https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173705.pdf#page=1",
         "historical_holder_prospectus": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm"
       },
-      "limits": "Primary 8-K body has Items 7.01 and 9.01 despite additional EDGAR index tags, and only substantive Exhibit 99.1; no executed facility located. The SEC exhibit does not specify securities-sale proceeds. No settlement allocation, exact financing economics, release/repledge of specific old collateral, family transfer or TAE funding traced."
+      "limits": "Primary 8-K body has Items 7.01 and 9.01 despite additional EDGAR index tags, and only substantive Exhibit 99.1; no executed facility located. The SEC exhibit does not specify securities-sale proceeds. No settlement allocation, exact financing economics, release/repledge of specific old collateral, family transfer or TAE funding traced.",
+      "follow_up_observations": [
+        {
+          "review_date": "2026-12-01",
+          "sec_accepted_utc": "2026-12-01T13:46:20Z",
+          "source_8_k_a": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/djt20261201_8ka.htm",
+          "source_replacement_exhibit_99_1": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/ex_1052565.htm",
+          "form_items": "7.01, 9.01",
+          "issuer_explained_original_extra_item_tags_as_inadvertent": true,
+          "issuer_confirmed_bitcoin_related_securities_sale_proceeds_in_replacement_exhibit": true,
+          "scope": "Documentary correction to same repurchase. No new completed financing, spot BTC sales, terms, allocation or lender identified."
+        }
+      ]
     }
   ],
   "no_cash_flow_total": true
