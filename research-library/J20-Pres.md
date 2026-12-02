@@ -508,3 +508,9 @@ See [`Tmanch_CH7_open_questions.md`](Tmanch_CH7_open_questions.md) for the filin
 |---|---|---|---|---:|---:|---|
 | **J20-2026-168** | 2026-11-30 effective; Dec. 1 announced | Canada added 41 entities and one individual to Schedule 1 under SOR/2026-262. The new Canadian listing of Alabuga SEZ overlaps a U.S. record. | Operative text and date verified; effects unmeasured; no U.S. action | — | — | [Canadian text, scope and overlaps](Tmanch_CH7_Dec02_Canada_Russia_and_Chornobyl_Source_Note.md#j20-2026-168-sanctions-effective-november-30-announced-december-1) |
 | **J20-2026-169** | 2026-11-09 pledge; Dec. 1 reiterated | Canada's CAD 40 million Chornobyl confinement repair pledge belongs to the Paris donor round that the EBRD reported at EUR 303 million. It is not fresh December cash. | Donor and administrator corroborate pledge stage; contribution receipt and onward cash unverified | — | — | [Donor and fund reconciliation](Tmanch_CH7_Dec02_Canada_Russia_and_Chornobyl_Source_Note.md#j20-2026-169-chornobyl-pledge-not-recipient-cash) |
+
+## Ukrainian own-source budget performance
+
+| ID | Date | Reconciled action or result | Evidence status | Russia benefit | Ukraine/allied cost | Source |
+|---|---|---|---|---:|---:|---|
+| **J20-2026-170** | 2026-12-02 release; January–November 2026 performance | Ukraine’s Budget Committee reports UAH 85.1 billion in own-source general-fund revenue below plan, including UAH 67.6 billion from August. This is separate from the 2027 external-financing need and not a new receipt. | Provisional committee data; chair attributes timing to intensified Russian attacks; amount attributable to attacks not measured | — | Fiscal pressure | [Committee source and budget stages](Tmanch_CH7_Nov24_Ukraine_2027_Financing_Source_Note.md#december-2-domestic-revenue-pressure-in-2026-ahead-of-the-planned-2027-vote) |
