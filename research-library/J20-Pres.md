@@ -501,3 +501,10 @@ See [`Tmanch_CH7_open_questions.md`](Tmanch_CH7_open_questions.md) for the filin
 |---|---|---|---|---:|---:|---|
 | **J20-2026-166** | 2026-11-20 decision; 2026-12-01 start | Estonia suspended crossings at five road border points with Russia, with six-month review. Narva customs rail continues; EU sanctions are unchanged. | Estonian government and customs directly document scope; actual diversion or enforcement outcomes unmeasured | Reduced direct access | Local travel and freight costs | [Order and customs scope](Tmanch_CH7_Dec01_Estonia_Russia_Road_Border_Source_Note.md) |
 | **J20-2026-167** | 2026-12-01 | Rutte confirms delivery of allied-paid PURL PAC-3 interceptors, without naming quantity or package; separately reported 48-missile delay not reconciled. | Official statement verifies delivery assertion, not a lot-level record or delivery under separate sale | — | — | [NATO transcript and limits](Tmanch_CH7_Dec01_PURL_Patriot_Delivery_Source_Note.md) |
+
+## Canadian Russia sanctions and civilian nuclear safety support
+
+| ID | Date | Reconciled action or result | Evidence status | Russia benefit | Ukraine/allied cost | Source |
+|---|---|---|---|---:|---:|---|
+| **J20-2026-168** | 2026-11-30 effective; Dec. 1 announced | Canada added 41 entities and one individual to Schedule 1 under SOR/2026-262. The new Canadian listing of Alabuga SEZ overlaps a U.S. record. | Operative text and date verified; effects unmeasured; no U.S. action | — | — | [Canadian text, scope and overlaps](Tmanch_CH7_Dec02_Canada_Russia_and_Chornobyl_Source_Note.md#j20-2026-168-sanctions-effective-november-30-announced-december-1) |
+| **J20-2026-169** | 2026-11-09 pledge; Dec. 1 reiterated | Canada's CAD 40 million Chornobyl confinement repair pledge belongs to the Paris donor round that the EBRD reported at EUR 303 million. It is not fresh December cash. | Donor and administrator corroborate pledge stage; contribution receipt and onward cash unverified | — | — | [Donor and fund reconciliation](Tmanch_CH7_Dec02_Canada_Russia_and_Chornobyl_Source_Note.md#j20-2026-169-chornobyl-pledge-not-recipient-cash) |
