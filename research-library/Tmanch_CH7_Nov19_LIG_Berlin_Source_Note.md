@@ -69,6 +69,12 @@ Both name Boehly as an individual and give Eldridge Industries as his employer; 
 
 The two estimates total RON 10,327,100, excluding the separate guarantee. They predate the consortium announcement and identify local operating counterparties, not actual deliveries, paid invoices or any ownership transfer. No addition to cash totals.
 
+## December 3: reported DFC stake and projected U.S. returns
+
+[AP's December 3 interviews](https://apnews.com/article/2d1bdcbf2e5dc1f496e85eb63e4d4ebd) attribute a prospective **17.5% DFC stake** to two unnamed senior U.S. officials, alongside a projected U.S. return of more than **$3.5 billion** and up to a year to finalize. AP uses both revenue and profit to characterize the estimate and provides no calculation, time horizon for returns, distribution waterfall or cash schedule. The [November 25 consortium release](https://via.tt.se/pressmeddelande/4658104/american-led-consortium-announces-agreement-to-acquire-lukoil-internationals-global-energy-portfolio?lang=en&publisherId=259167) verifies the proposed ownership interest without an upfront taxpayer contribution, not its percentage or absence of contingent obligations. Do not use the quoted estimate and stake to derive a total equity value, treat the projected return as government revenue received, or infer an individual beneficiary.
+
+One official said the deal would face OFAC review before and after closing. [OFAC FAQ 1224](https://ofac.treasury.gov/faqs/1224) independently confirms separate authorization is needed for closing, identifies blocked funds under U.S. jurisdiction and no upfront windfall as criteria, and says OFAC expects review before subsequent material divestments. That guidance is not a transaction license. The structure could redirect control and future returns to the buyers and DFC; Lukoil's ability to realize consideration remains contingent on actual custody, applicable sanctions and release terms. No verified closing, stake issuance, cash proceeds or transfer to Russia. Existing scores and cash totals unchanged.
+
 ## Berlin
 
 **J20-2026-115** records allied coordination, not a discrete U.S. transfer or guaranteed protection. It sits alongside, not inside, the equipment mobilization reported under [J20-2026-104](Tmanch_CH7_Nov12_EU_Winter_Source_Note.md), [J20-2026-102](Tmanch_CH7_Nov10_Denmark_Source_Note.md), and the separate prior PURL record (legacy J20-032).

@@ -45,3 +45,15 @@ The [Fund's procurement rules](https://www.energy-community.org/Ukraine/Fund/pro
 **J20-2026-152: separate SEK 540 million winter package.** Sweden's [November 24 release](https://www.regeringen.se/pressmeddelanden/2026/11/sverige-stottar-ukraina-med-ett-nytt-vinterpaket/) and [November 25 English release](https://www.government.se/press-releases/2026/11/sweden-supports-ukraine-with-new-winter-package/) describe the same package: **SEK 155 million** for the Ukrainian Red Cross, **SEK 85 million** in energy support through UNDP, and **SEK 300 million** of procurement authority for Sweden's Civil Defence and Resilience Agency. None is presented as another Fund deposit. The announcement does not verify agency procurement outlays, Red Cross or UNDP receipt, equipment delivery or household distribution. This is also separate from the [October 19 package](https://government.se/press-releases/2026/10/sweden-bolsters-ukraine-resilience-with-new-support-package-ahead-of-winter/), which included SEK 271 million via UNDP.
 
 **Separate AidEnergy logistics series.** Ukraine's [Energy Ministry readout](https://www.kmu.gov.ua/news/u-2026-rotsi-ukraina-otrymala-rekordnyi-obsiah-enerhetychnoi-humanitarnoi-dopomohy-vid-pochatku-povnomasshtabnoi-viiny-denys-shmyhal) reports nearly **9,000 tonnes** of humanitarian energy equipment arrived in 2026 as of the release. Since March 2022 it reports 2,759 shipments weighing 35,388.2 tonnes and more than 32,468 tonnes received by end recipients. These are differently staged figures. Do not infer an inventory balance from subtraction, add the Azerbaijani shipment to the aggregate, or equate the tonnage with UESF procurement or receipts.
+
+## December 2 fund-wide signed amounts and deposits
+
+The [Energy Community dashboard](https://www.energy-community.org/Ukraine/Fund/overview.html#contributions-to-the-fund) labels its December 2 donor table as signed, not cash. Comparison with the November 24 baseline above:
+
+| Stage | November 24 EUR | December 2 EUR | Change EUR |
+| --- | ---: | ---: | ---: |
+| Pledged | 2,577,206,986 | 2,578,967,821 | +1,760,835 |
+| Signed | 2,485,718,171 | 2,556,479,006 | +70,760,835 |
+| Deposited | 2,480,170,063 | 2,481,930,898 | +1,760,835 |
+
+Pledged less deposited stayed €97,036,923. Signed less deposited rose €69 million (€5,548,108 to €74,548,108); the implied pledged-but-unsigned amount fell by the same amount. These are differences between snapshots, not proof of identified new wires, the exact pledges converted into signed grants, or a supplier payout. The December 2 U.S. line (€71,246,826) is the signed column, not a new U.S. deposit. The aggregate supports funding capacity for Ukraine's civilian energy recovery; no new procurement, delivery or benefit amount inferred.
