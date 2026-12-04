@@ -1,6 +1,6 @@
 {
   "scope": "Dated prospective refinancing observations, the separate November 16 repurchase, and issuer-confirmed November 30 payoff and replacement financing. This is not a personal-receipt total.",
-  "review_date": "2026-12-01",
+  "review_date": "2026-12-04",
   "observations": [
     {
       "observation_id": "TAE-REF01",
@@ -261,7 +261,7 @@
       "disclosure_date": "2026-11-30",
       "sec_accepted_utc": "2026-11-30T21:19:43Z",
       "old_note_cusip": "25400QAA3",
-      "principal_retired_usd": 883500000,
+      "principal_retired_usd": 883505000,
       "remaining_principal_usd": 0,
       "issuer_reported_payment_established": true,
       "actual_new_financing_usd_approx": 450000000,
@@ -272,8 +272,26 @@
       "actual_asset_sale_usd": null,
       "spot_bitcoin_sale_established": false,
       "issuer_ir_pdf_says_cash_included_bitcoin_related_securities_sale_proceeds": true,
-      "new_lender_identity": null,
-      "new_credit_terms": null,
+      "new_lender_identity": [
+        "Coinbase Credit, Inc.",
+        "Blockchain.com (BVI) II Limited"
+      ],
+      "new_credit_terms": [
+        {
+          "principal_usd": 250000000,
+          "annual_rate": "federal funds target upper bound plus 1.50 percentage points",
+          "initial_loan_to_value_pct": 70,
+          "maturity": "2027-09-27",
+          "embedded_collar": true
+        },
+        {
+          "principal_usd": 200000000,
+          "annual_rate_pct": 8.15,
+          "initial_loan_to_value_pct": 74,
+          "maturity": "Notice-based; no fixed maturity",
+          "embedded_collar": false
+        }
+      ],
       "bitcoin_pledged_quantity": null,
       "named_november_payees": null,
       "actual_paying_agent_deposit_usd": null,
@@ -291,9 +309,10 @@
         "edgar_index": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/0001437749-26-038459-index.htm",
         "sec_exhibit_99_1": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm",
         "issuer_ir_pdf": "https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173705.pdf#page=1",
-        "historical_holder_prospectus": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm"
+        "historical_holder_prospectus": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm",
+        "form_8k_december_2": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm"
       },
-      "limits": "Primary 8-K body has Items 7.01 and 9.01 despite additional EDGAR index tags, and only substantive Exhibit 99.1; no executed facility located. The SEC exhibit does not specify securities-sale proceeds. No settlement allocation, exact financing economics, release/repledge of specific old collateral, family transfer or TAE funding traced.",
+      "limits": "Issuer reports aggregate deposit to trustee or paying agent and discharge of old liens in separate December 2 8-K. Exact BTC quantities, intraday deposit, net proceeds, settlements by holder, deal-specific collateral joins, family transfer and TAE funding unverified.",
       "follow_up_observations": [
         {
           "review_date": "2026-12-01",
@@ -304,8 +323,20 @@
           "issuer_explained_original_extra_item_tags_as_inadvertent": true,
           "issuer_confirmed_bitcoin_related_securities_sale_proceeds_in_replacement_exhibit": true,
           "scope": "Documentary correction to same repurchase. No new completed financing, spot BTC sales, terms, allocation or lender identified."
+        },
+        {
+          "review_date": "2026-12-04",
+          "disclosure_date": "2026-12-02",
+          "source_8k": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+          "borrowings_date": "2026-11-30",
+          "withdrawal_cutoff_utc": "2026-11-25T22:00:00Z",
+          "all_outstanding_holders_exercised_as_reported": true,
+          "issuer_reported_old_liens_released": true,
+          "scope": "Terms and aggregate cash deposit disclosed for the same financing and payoff, not another event."
         }
-      ]
+      ],
+      "issuer_reported_trustee_or_paying_agent_deposit_usd": 883505000,
+      "actual_new_financing_usd": 450000000
     }
   ],
   "no_cash_flow_total": true
