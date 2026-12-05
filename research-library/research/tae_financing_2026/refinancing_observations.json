@@ -1,6 +1,6 @@
 {
   "scope": "Dated prospective refinancing observations, the separate November 16 repurchase, and issuer-confirmed November 30 payoff and replacement financing. This is not a personal-receipt total.",
-  "review_date": "2026-12-04",
+  "review_date": "2026-12-05",
   "observations": [
     {
       "observation_id": "TAE-REF01",
@@ -348,6 +348,17 @@
           "price_decline_pct_conditionally_implied": 14.94,
           "actual_margin_call_or_realization_verified": false,
           "scope": "Filed thresholds and stress sensitivity only; no live collateral or payoff change established."
+        },
+        {
+          "review_date": "2026-12-05",
+          "report_date": "2026-12-04",
+          "source": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
+          "source_type": "Reuters report quoting one unnamed person",
+          "reported_margin_call_transfer_usd": 25000000,
+          "issuer_or_lender_confirmed": false,
+          "denomination_or_application_verified": false,
+          "verified_liquidation": false,
+          "scope": "Not included in verified cash, repayment or loss totals."
         }
       ],
       "issuer_reported_trustee_or_paying_agent_deposit_usd": 883505000,
