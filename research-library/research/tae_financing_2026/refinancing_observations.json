@@ -310,7 +310,8 @@
         "sec_exhibit_99_1": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm",
         "issuer_ir_pdf": "https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173705.pdf#page=1",
         "historical_holder_prospectus": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm",
-        "form_8k_december_2": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm"
+        "form_8k_december_2": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+        "blockchain_com_master_agreement": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/ex_1053229.htm"
       },
       "limits": "Issuer reports aggregate deposit to trustee or paying agent and discharge of old liens in separate December 2 8-K. Exact BTC quantities, intraday deposit, net proceeds, settlements by holder, deal-specific collateral joins, family transfer and TAE funding unverified.",
       "follow_up_observations": [
@@ -333,6 +334,20 @@
           "all_outstanding_holders_exercised_as_reported": true,
           "issuer_reported_old_liens_released": true,
           "scope": "Terms and aggregate cash deposit disclosed for the same financing and payoff, not another event."
+        },
+        {
+          "review_date": "2026-12-04",
+          "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/ex_1053229.htm",
+          "locators": [
+            "Sections 5.4(e) and 5.6",
+            "Schedules 2 and 4"
+          ],
+          "blockchain_com_facility_initial_ltv_pct": 74,
+          "blockchain_com_facility_liquidation_ltv_pct": 87,
+          "blockchain_com_facility_margin_call_ltv_pct": null,
+          "price_decline_pct_conditionally_implied": 14.94,
+          "actual_margin_call_or_realization_verified": false,
+          "scope": "Filed thresholds and stress sensitivity only; no live collateral or payoff change established."
         }
       ],
       "issuer_reported_trustee_or_paying_agent_deposit_usd": 883505000,
