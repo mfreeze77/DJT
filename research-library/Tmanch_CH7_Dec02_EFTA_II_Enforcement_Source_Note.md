@@ -9,3 +9,5 @@ The [House floor text](https://docs.house.gov/billsthisweek/20261130/H185_SUS_xm
 ## December 4 enrollment
 
 [GovInfo published the enrolled H.R. 185](https://www.govinfo.gov/app/details/BILLS-119hr185enr) with a December 4 date. This identifies the agreed legislative text, not presidential disposition or a release. The public-law number displayed in the metadata is the existing law being amended, not an enactment number for H.R. 185. Do not infer the date of formal presentment from the enrollment date alone.
+
+The [December 3 Congressional Record, S5976](https://www.govinfo.gov/content/pkg/CREC-2026-12-03/pdf/CREC-2026-12-03-pt1-PgS5976-5.pdf#page=1), separately verifies the House notice that the Speaker signed the enrolled bill and the subsequent signing by Senate President pro tempore Chuck Grassley. These are congressional signatures. Formal presentment date, presidential disposition and any new document release remain unverified in the sources checked.
