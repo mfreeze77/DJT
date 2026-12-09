@@ -19,3 +19,7 @@ The Commission's [EUR 37 million headline](https://civil-protection-humanitarian
 [World Bank document ESRSAFR1735, December 1, pp. 2–3](https://documents1.worldbank.org/curated/en/099120126150519940/pdf/P178946-2970aef4-56ef-4b25-8a44-264671d0bf9b.pdf#page=2) gives December 15 as an **estimated** Board date for proposed PEACE additional financing 11 (P178946). The readiness summary does not establish an exact link between that financing and the announced Japanese tranche or cash. Its project-cost figures are not disbursements. Check Board decision, signed agreement/funding ID and Ukrainian treasury credit separately.
 
 **Effect:** targeted prospective resources for Ukraine's ongoing civilian budget needs. ERA uses revenues from immobilized Russian assets for repayment; forecasts are not Russian principal confiscation, current asset proceeds, or an observed incremental payment.
+
+## Additional recipient-source confirmation
+
+[Zelenskyy's joint press conference with Finland](https://www.president.gov.ua/en/news/zayava-prezidenta-ukrayini-pid-chas-spilnogo-z-premyer-minis-107721) directly confirms the same EUR 115 million shelter headline and 25 participants. The named participants include institutions, not just countries, and that list is not an amount-by-donor schedule or cash ledger. He discussed a separate defense package of more than EUR 340 million on the same visit; see J20-2026-194. The two amounts cover different efforts and neither is a verified receipt.
