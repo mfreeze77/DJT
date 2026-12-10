@@ -7,3 +7,7 @@
 - **§1230:** Would permit foreign contributions to the Ukraine Security Assistance Initiative from FY2027 under specified terms. The introduced text replaces $400 million with the same $400 million in subsection (f)(12); the number was already in [P.L. 119-60 §1243](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm) for FY2027. This is not another $400 million authorization to count, and authorization is not appropriation, obligation or payment.
 
 If enacted, these provisions could provide more predictability for Ukraine and NATO and additional allied funding options. Their immediate effect is procedural and prospective; no funding, Iran measure, withdrawal or shipment is booked. The evidence also distinguishes competing congressional preferences from White House statements and from completed executive actions.
+
+## December 10 scheduled consideration
+
+[Reported H.Res. 1691](https://www.govinfo.gov/content/pkg/BILLS-119hres1691rh/html/BILLS-119hres1691rh.htm) is the rule for H.R. 11244 and H.R. 11245, not the separate stopgap resolution or the farm bill rule. The [House Republican Cloakroom's December 10 schedule](https://repcloakroom.house.gov/) lists the rule and both bills. A schedule is not a vote result. No December House passage, Senate concurrence, enacted FY2027 authority or specific U.S. transfer was verified at the morning cutoff.
