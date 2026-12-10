@@ -1,6 +1,6 @@
 {
   "scope": "Separate noncash merger-process observations; issuer-reported procedural milestone and prospective timetable, not monetary transactions or completed merger",
-  "review_date": "2026-11-26",
+  "review_date": "2026-12-10",
   "observations": [
     {
       "observation_id": "TAE-MERGER01",
@@ -63,6 +63,11 @@
             "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038289/djt20261125_defa14a.htm",
             "time": "10:00",
             "timezone_as_stated": "Eastern Time"
+          },
+          {
+            "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038576/djt20261125_8k.htm",
+            "time": "10:00",
+            "timezone_as_stated": "Eastern Time"
           }
         ],
         "conflict_resolution": "The November 25 SEC supplement corroborates the definitive notice at 10:00 Eastern; the earlier 09:15 issuer release is retained as chronology. The reason for the difference is not established.",
@@ -76,12 +81,23 @@
         }
       },
       "mailing": {
-        "status": "issuer_reported_TMTG_mailed_receipt_unverified",
+        "status": "issuer_reported_both_sent_receipt_unverified",
         "report_date": "2026-11-09",
         "actual_mailing_date": null,
         "independently_verified_receipt": false,
         "TMTG_proxy": "has been mailed per issuer release",
-        "TAE_prospectus_consent_solicitation": "will be sent per same release; prospective"
+        "TAE_prospectus_consent_solicitation": "prospective in November 9 release; issuer-reported sent in December 1 filing",
+        "current_issuer_report": {
+          "filing_date": "2026-12-01",
+          "period_of_report": "2026-11-25",
+          "accession": "0001437749-26-038576",
+          "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038576/djt20261125_8k.htm",
+          "status": "issuer_reports_both_sent",
+          "TMTG_proxy": "mailed around November 6 per Exhibit 99.1",
+          "TAE_prospectus_consent_solicitation": "sent per Item 8.01; exact date unverified",
+          "independently_verified_receipt": false,
+          "returned_consents_verified": false
+        }
       },
       "TAE_stockholder_approval": {
         "method_as_stated": "written consent",
@@ -107,7 +123,7 @@
         "TAE-T20",
         "TAE-REF01"
       ],
-      "limits": "Separate SEC EFFECT and definitive prospectus acquired. Filing, acceptance, document and effectiveness dates remain distinct. The current time is corroborated by two SEC filings; the discrepant earlier release is retained as chronology. TMTG mailing now issuer-reported; no independently verified receipt, vote, merger, new financing, asset sale, family receipt or policy bargain established. The earlier expected-mailing stage remains in prior_source_snapshots. The November 9 release supplied no meeting time. Disclosure amendment dates differ from SEC metadata as described in the Q3 source note.",
+      "limits": "Separate SEC EFFECT and definitive prospectus acquired. Filing, acceptance, document and effectiveness dates remain distinct. The current time is corroborated by two SEC filings; the discrepant earlier release is retained as chronology. TMTG mailing now issuer-reported; no independently verified receipt, vote, merger, new financing, asset sale, family receipt or policy bargain established. The earlier expected-mailing stage remains in prior_source_snapshots. The November 9 release supplied no meeting time. Disclosure amendment dates differ from SEC metadata as described in the Q3 source note. December 1 filing confirms TAE consent materials also sent, not consents returned; board descriptions are conditional appointments only.",
       "prior_source_snapshots": [
         {
           "as_recorded": "2026-11-06 earlier watch",
@@ -326,7 +342,28 @@
       ],
       "source_manifests": [
         "../../Tmanch_CH7_Nov9_TMTG_Q3_Source_Manifest.json"
-      ]
+      ],
+      "proposed_board": {
+        "status": "conditional_on_closing",
+        "source": "TAE-S42",
+        "authorized_initial_seats": 9,
+        "TMTG_designees": [
+          "Kevin McGurn",
+          "Donald Trump Jr."
+        ],
+        "TAE_designees": [
+          "Michl Binderbauer",
+          "Michael B. Schwab"
+        ],
+        "mutual_other_designees_named": [
+          "Boris Epshteyn",
+          "Robert Goodof",
+          "Michael Metcalf",
+          "Meredith O’Rourke"
+        ],
+        "other_designee_open": 1,
+        "appointments_effective": false
+      }
     }
   ],
   "no_cash_flow_total": true,
@@ -346,6 +383,10 @@
     {
       "date": "2026-11-26",
       "description": "November 25 SEC supplement corroborates 15:00 UTC for the merger vote on December 14, after the separate 14:00 UTC annual meeting; earlier source times retained."
+    },
+    {
+      "date": "2026-12-10",
+      "description": "December 1 SEC corroboration, issuer-reported TAE solicitation, and definitive prospectus's proposed board roles. No total changes."
     }
   ]
 }

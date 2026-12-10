@@ -11,3 +11,10 @@ If enacted, these provisions could provide more predictability for Ukraine and N
 ## December 10 scheduled consideration
 
 [Reported H.Res. 1691](https://www.govinfo.gov/content/pkg/BILLS-119hres1691rh/html/BILLS-119hres1691rh.htm) is the rule for H.R. 11244 and H.R. 11245, not the separate stopgap resolution or the farm bill rule. The [House Republican Cloakroom's December 10 schedule](https://repcloakroom.house.gov/) lists the rule and both bills. A schedule is not a vote result. No December House passage, Senate concurrence, enacted FY2027 authority or specific U.S. transfer was verified at the morning cutoff.
+
+
+## December 10 floor result: consideration rule failed
+
+The [House Clerk's roll 350](https://clerk.house.gov/evs/2026/roll350.xml) shows the House ordered the previous question 212–210. On the rule itself, [roll 351](https://clerk.house.gov/Votes/2026351) ([machine-readable tally](https://clerk.house.gov/evs/2026/roll351.xml)) then records **197–224, failed**: 196 Republicans and one independent in favor, 14 Republicans and 210 Democrats opposed, 11 not voting. This blocked the proposed floor route for the defense authorization and the separate FISA bill; it was not an up-or-down vote on either substantive bill or any specific Ukraine provision. No December passage through another route, enactment, appropriation, Pentagon movement order or transfer is established by this vote.
+
+The effect is delay and legislative uncertainty for those prospective safeguards, not rollback of the FY2026 law. [Separate Army command alignment and EU process](Tmanch_CH7_Dec10_Army_and_EU_Mobility_Source_Note.md) are not acts under the rejected rule.
