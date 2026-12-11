@@ -20,3 +20,7 @@
 ## December 10: House enrollment-correction resolution
 
 The [House Clerk's floor record](https://clerk.house.gov/FloorSummary/ViewFloorActions) shows that the House agreed without objection to **H.Con.Res. 128**, concerning corrections in the enrollment of H.R. 1520, at 17:41 Eastern on December 10. This is a discrete House procedural action; the source does not by itself establish that the bill was enrolled, the Senate concurred in either measure, or the President signed. No correction text was verified at the cutoff. [Senate floor coverage](https://www.dailypress.senate.gov/) and [H.R. 1520 bill-status data](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml) did not show same-text concurrence at this check. The existing December 11 backstop remains the one established in the record. This does not establish a lapse or any executed restriction on aid. See [J20-2026-198](Tmanch_CH7_Dec10_Army_and_EU_Mobility_Source_Note.md#j20-2026-198-army-alignment-not-a-shutdown-move) for a separately evidenced command change.
+
+### December 11 morning schedule check
+
+[Senate Daily Press](https://www.dailypress.senate.gov/) schedules an 11:45 a.m. Eastern vote on **cloture on the concurrence motion** for H.R. 1520. This is not the concurrence vote itself. The check precedes that scheduled time; there is no verified same-text concurrence, enactment or cutoff then. The annual defense authorization is separate.
