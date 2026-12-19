@@ -1,0 +1,13 @@
+# December 19 evidence note: Black Sea and road freight
+
+## Berlin Black Sea appeal
+
+The [December 18 joint statement](https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/12/dichiarazione-congiunta-e4-r4-berlino-18-dicembre-2026/) is the record of the meeting in Berlin, rather than [Germany's advance statement](https://www.auswaertiges-amt.de/en/newsroom/news/2815898-2815898). France, Germany, Italy and the UK joined Egypt, Pakistan, Saudi Arabia and Türkiye in calling for an immediate ceasefire for Black Sea grain exports and committing to coordination to keep agricultural goods reaching markets. They also reaffirmed support for Ukraine's sovereignty and territorial integrity.
+
+This extends the constituency for civilian food trade beyond the [December 16 European Council appeal](https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/). It is not Moscow's assent, an enforcement mechanism, a vessel escort or a Black Sea operational annex to the holiday discussions in [J20-2026-235](J20-Pres.md). References to maritime missions in the Berlin statement concern other waters; they are not authority for a new Black Sea mission. If implemented, the proposed protection could benefit Ukraine's exporters and food importers including regional partners. No resulting movement of cargo or Russian economic concession is shown.
+
+## EU–Ukraine road freight extension
+
+On December 17 the EU and Ukraine signed the extension of their road-freight agreement through March 31, 2029. The [European Commission explanation](https://transport.ec.europa.eu/news-events/news/eu-and-ukraine-extend-road-transport-agreement-until-march-2029-2026-12-17_en) specifies that transit and bilateral rights continue and covered operations do not require permits. The [previous Joint Committee decision](https://eur-lex.europa.eu/eli/dec/2025/2352/oj/eng) ended March 31, 2027. The [Ukrainian presidency's report](https://www.president.gov.ua/en/news/ukrayina-ta-yevrosoyuz-pidpisali-memorandum-pro-strategichne-107861) identifies the signing and distinguishes it from the defence industry memorandum. The 2026 extension's numbered Joint Committee text was not located in this check.
+
+This preserves an existing alternative for Ukrainian exporters and EU carriers while maritime access is contested. It does not show that new cargo actually moved, that it replaced a measured volume of sea freight, or that the United States changed policy. It is separate from the [opening of EU accession clusters](Tmanch_CH7_Dec18_Evening_Records_and_Licensing_Note.md#ukraine-accession) and the defence memorandum's potential funding. Do not count old trade volume as an effect of this extension.
