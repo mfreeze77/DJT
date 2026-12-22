@@ -1,6 +1,6 @@
 {
-  "scope": "Separate prospective noncash refinancing observations; not monetary transactions or realized debt flows",
-  "review_date": "2026-11-10",
+  "scope": "Dated prospective refinancing observations, the separate November 16 repurchase, and issuer-confirmed November 30 payoff and replacement financing. This is not a personal-receipt total.",
+  "review_date": "2026-12-05",
   "observations": [
     {
       "observation_id": "TAE-REF01",
@@ -20,8 +20,8 @@
         "S21 section4.3(a), printed pp.42–43"
       ],
       "existing_optional_repurchase_principal_usd_approx": 1000000000,
-      "holder_exercise_date": "2026-11-30",
-      "consummation_limit": "Company notice specifies no more than ten business days after November 30; no actual notice/election/settlement acquired",
+      "holder_exercise_date": null,
+      "consummation_limit": "Required notice specifies consummation within ten business days after scheduled Repurchase Date; actual company notice, elections and settlement not acquired",
       "increment": "Possible credit facility; covenants, collateral and higher rates; explicit digital-asset sale fallback; issuer equity-efficiency judgment",
       "actual_new_loan_usd": null,
       "actual_asset_sale_usd": null,
@@ -91,8 +91,278 @@
             "CH7-TMTG-Q3-001",
             "TAE-REF01"
           ]
+        },
+        {
+          "review_date": "2026-11-30",
+          "source": "https://data.sec.gov/submissions/CIK0001849635.json",
+          "observation": "Post-16:00 UTC filing check found no issuer-reported election tally, agent deposit, settlement, financing or new balance; latest release concerning the instrument remains November 17.",
+          "limits": "Public filing absence at this check is not evidence of zero elections, zero payment or default.",
+          "as_of_utc": "2026-11-30T17:29:00Z",
+          "superseded_by": "TAE-REF02"
         }
-      ]
+      ],
+      "separate_disclosed_repurchase": {
+        "date": "2026-11-16",
+        "disclosure_date": "2026-11-17",
+        "instrument": "TMTG 0% senior secured convertible notes due 2028, not the TAE note receivable",
+        "status": "completed_as_reported_by_issuer",
+        "principal_retired_usd": 100000000,
+        "cash_paid_usd": null,
+        "cash_source_as_disclosed": "cash on hand",
+        "price_basis": "undisclosed discount to par",
+        "remaining_principal_immediately_after_usd_approx": 883500000,
+        "seller_identity": null,
+        "new_credit_or_collateral_release_established": false,
+        "historical_receipt_total_eligible": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926037406/ex_1047428.htm",
+        "separate_november_30_holder_option_settlement_established_as_of_november_17": false
+      },
+      "scheduled_repurchase_date": "2026-11-30",
+      "timing_qualification": {
+        "source": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125020967/ef20049966_ex4-1.htm",
+        "locator": "Section 4.3(a), printed pp. 42–44",
+        "delivery_and_withdrawal": "Close of business on second Business Day immediately preceding scheduled Repurchase Date, subject to depositary procedures as applicable",
+        "required_notice_summary": "Names scheduled Repurchase Date as last exercise date",
+        "operational_cutoff_verified": false,
+        "actual_settlement_date": null,
+        "public_reporting_checkpoint": "2026-11-30",
+        "calendar_source": "https://www.dfs.ny.gov/industry-guidance/bank_holidays_2026",
+        "conditional_notice_delivery_withdrawal_cutoff_utc": "2026-11-25T22:00:00Z",
+        "calendar_assumption": "New York banking calendar, with November 26 Thanksgiving; assumes no additional closures at the place of payment. Actual Company Notice and depositary instructions not acquired.",
+        "paying_agent_funding_rule": "Section 3.1(b) requires immediately available funds before 11:00 a.m. New York time on the Repurchase Date for cash due on that date (November 30 at 16:00 UTC); requirement does not establish a deposit.",
+        "initial_paying_agent": "U.S. Bank Trust Company, National Association (initial trustee appointment under §2.6(d)); operative appointment not verified",
+        "conditional_latest_consummation_date": "2026-12-14",
+        "consummation_calendar_assumption": "Ten Business Days after November 30 under the standard New York banking calendar. Actual notice date and settlement remain unverified.",
+        "actual_paying_agent_deposit_usd": null,
+        "actual_elected_principal_usd": null,
+        "actual_post_option_principal_usd": null,
+        "status": "Pre-disclosure timing reconstruction; superseded by TAE-REF02 for the completed payoff and zero remaining balance only. Intraday settlement, elections and agent deposit remain unverified."
+      },
+      "historical_holder_observations": {
+        "scope": "Dated fund-reported positions in TMTG's 0% senior secured convertible notes due May 29, 2028. Not TAE debt. Do not sum positions across dates or treat them as current holders, repurchase sellers, or payees.",
+        "cusip": "25400QAA3",
+        "isin": "US25400QAA31",
+        "historical_receipt_total_eligible": false,
+        "positions": [
+          {
+            "fund": "Fidelity Convertible Securities Fund",
+            "as_of": "2026-08-31",
+            "principal_usd": 4935000,
+            "reported_fair_value_usd": 4762275,
+            "sec_nport": "https://www.sec.gov/Archives/edgar/data/708191/000003540226006754/xslFormNPORT-P_X01/primary_doc.xml",
+            "schedule": "https://www.sec.gov/Archives/edgar/data/708191/000003540226006754/QTLY_308_20260831.htm"
+          },
+          {
+            "fund": "Harbor Ares Systematic Convertible Securities Fund",
+            "as_of": "2026-07-31",
+            "principal_usd": 100000,
+            "reported_fair_value_usd": 96000,
+            "sec_nport": "https://www.sec.gov/Archives/edgar/data/793769/000141036826099293/xslFormNPORT-P_X01/primary_doc.xml"
+          },
+          {
+            "fund": "REX Bitcoin Corporate Treasury Convertible Bond ETF (BMAX)",
+            "as_of": "2026-03-31",
+            "principal_usd": 483000,
+            "reported_fair_value_usd": 448888.13,
+            "sec_nport": "https://www.sec.gov/Archives/edgar/data/1771146/000119312526251050/xslFormNPORT-P_X01/primary_doc.xml",
+            "status": "Former holder; fund liquidated in April. The ETF shareholder distribution does not establish disposition of this note position or any issuer repayment.",
+            "liquidation_supplement": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626000689/etfot-497liquidationofrexb.htm",
+            "distribution_memo": "https://infomemo.theocc.com/infomemos?number=58828"
+          },
+          {
+            "fund": "State Street SPDR Bloomberg Convertible Securities ETF",
+            "as_of": "2026-09-30",
+            "principal_usd": 11250000,
+            "reported_fair_value_usd": 10931400,
+            "source": "https://www.sec.gov/Archives/edgar/data/1064642/000141036826123601/primary_doc.xml",
+            "series_id": "S000022925"
+          },
+          {
+            "fund": "1290 VT Convertible Securities Portfolio",
+            "as_of": "2026-09-30",
+            "principal_usd": 150000,
+            "reported_fair_value_usd": 145499.91,
+            "source": "https://www.sec.gov/Archives/edgar/data/1027263/000207169126027898/primary_doc.xml"
+          },
+          {
+            "fund": "Saba Capital Income & Opportunities Fund II",
+            "as_of": "2026-04-30",
+            "principal_usd": 1122000,
+            "reported_fair_value_usd": 1050667,
+            "source": "https://www.sec.gov/Archives/edgar/data/828803/000139834426011925/fp0099012-1_ncsrsixbrl.htm#:~:text=1%2C050%2C667",
+            "identity_match": "Issuer, 0% coupon and May 29, 2028 maturity in filed schedule"
+          },
+          {
+            "fund": "Saba Capital Income & Opportunities Fund II",
+            "as_of": "2026-07-31",
+            "principal_usd": 898000,
+            "reported_fair_value_usd": 861969,
+            "source": "https://www.sec.gov/Archives/edgar/data/828803/000104916926002655/fp0100945-2_nportex.htm#:~:text=861%2C969",
+            "identity_match": "Issuer, 0% coupon and May 29, 2028 maturity in filed schedule",
+            "limits": "Earlier position was $224,000 larger; disposition, buyer and November election unverified."
+          },
+          {
+            "fund": "Fidelity Convertible Securities Fund",
+            "as_of": "2026-10-30",
+            "principal_usd": null,
+            "reported_fair_value_usd": 4800022,
+            "source": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2FCONSEC-HRMNTH.PDF",
+            "source_type": "Rolling sponsor holdings PDF, October 30 vintage inspected",
+            "limits": "Market value only. Portfolio report may include pro rata indirect holdings; do not infer principal or payment."
+          }
+        ],
+        "november_holder_election_or_payment_join_established": false,
+        "prospectus_baseline": {
+          "date": "2025-06-13",
+          "source": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm",
+          "scope": "Selling Securityholders, footnotes; note-underlying shares only, excluding PIPE stock. 28.8 note-underlying shares per $1,000 at the initial rate. Dated historical positions, not November allocations.",
+          "four_exact_positions_total_usd": 260000000,
+          "positions": [
+            {
+              "holder": "Sculptor Special Funding, LP",
+              "footnote": 64,
+              "note_underlying_shares": 3024000,
+              "derived_principal_usd": 105000000
+            },
+            {
+              "holder": "Atlas Macro Master Fund, Ltd.",
+              "footnote": 16,
+              "note_underlying_shares": 1728000,
+              "derived_principal_usd": 60000000
+            },
+            {
+              "holder": "Alpine Partners (BVI), L.P.",
+              "footnote": 4,
+              "note_underlying_shares": 1440000,
+              "derived_principal_usd": 50000000
+            },
+            {
+              "holder": "Tech Opportunities LLC",
+              "footnote": 67,
+              "note_underlying_shares": 1296000,
+              "derived_principal_usd": 45000000,
+              "manager_context": "Hudson Bay Capital Management LP had voting and investment power."
+            },
+            {
+              "holder": "Saba Capital Income & Opportunities Fund II",
+              "footnote": 61,
+              "note_underlying_shares": 32313,
+              "derived_principal_usd": null,
+              "caution": "Fractional-share rounding; consistent with separately reported April 2026 principal of $1,122,000; do not use shares to assign an exact June principal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "observation_id": "TAE-REF02",
+      "type": "completed_note_repurchase_and_replacement_financing",
+      "issuer": "Trump Media & Technology Group Corp.",
+      "disclosure_date": "2026-11-30",
+      "sec_accepted_utc": "2026-11-30T21:19:43Z",
+      "old_note_cusip": "25400QAA3",
+      "principal_retired_usd": 883505000,
+      "remaining_principal_usd": 0,
+      "issuer_reported_payment_established": true,
+      "actual_new_financing_usd_approx": 450000000,
+      "new_financing_collateral_class": "bitcoin",
+      "new_financing_net_proceeds_used_for": "repurchase only",
+      "new_financing_net_proceeds_usd": null,
+      "exact_cash_on_hand_contribution_usd": null,
+      "actual_asset_sale_usd": null,
+      "spot_bitcoin_sale_established": false,
+      "issuer_ir_pdf_says_cash_included_bitcoin_related_securities_sale_proceeds": true,
+      "new_lender_identity": [
+        "Coinbase Credit, Inc.",
+        "Blockchain.com (BVI) II Limited"
+      ],
+      "new_credit_terms": [
+        {
+          "principal_usd": 250000000,
+          "annual_rate": "federal funds target upper bound plus 1.50 percentage points",
+          "initial_loan_to_value_pct": 70,
+          "maturity": "2027-09-27",
+          "embedded_collar": true
+        },
+        {
+          "principal_usd": 200000000,
+          "annual_rate_pct": 8.15,
+          "initial_loan_to_value_pct": 74,
+          "maturity": "Notice-based; no fixed maturity",
+          "embedded_collar": false
+        }
+      ],
+      "bitcoin_pledged_quantity": null,
+      "named_november_payees": null,
+      "actual_paying_agent_deposit_usd": null,
+      "tae_funding_trace_established": false,
+      "historical_receipt_total_eligible": false,
+      "national_benefit": "not established",
+      "joins": [
+        "TAE-REF01",
+        "J20-2026-065",
+        "J20-2026-163",
+        "CH7-TMTG-Q3-001"
+      ],
+      "sources": {
+        "form_8k": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/djt20261130_8k.htm",
+        "edgar_index": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/0001437749-26-038459-index.htm",
+        "sec_exhibit_99_1": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm",
+        "issuer_ir_pdf": "https://s3.amazonaws.com/b2icontent.irpass.cc/2660/rl173705.pdf#page=1",
+        "historical_holder_prospectus": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125022485/ny20050075x2_424b3.htm",
+        "form_8k_december_2": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+        "blockchain_com_master_agreement": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/ex_1053229.htm"
+      },
+      "limits": "Issuer reports aggregate deposit to trustee or paying agent and discharge of old liens in separate December 2 8-K. Exact BTC quantities, intraday deposit, net proceeds, settlements by holder, deal-specific collateral joins, family transfer and TAE funding unverified.",
+      "follow_up_observations": [
+        {
+          "review_date": "2026-12-01",
+          "sec_accepted_utc": "2026-12-01T13:46:20Z",
+          "source_8_k_a": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/djt20261201_8ka.htm",
+          "source_replacement_exhibit_99_1": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/ex_1052565.htm",
+          "form_items": "7.01, 9.01",
+          "issuer_explained_original_extra_item_tags_as_inadvertent": true,
+          "issuer_confirmed_bitcoin_related_securities_sale_proceeds_in_replacement_exhibit": true,
+          "scope": "Documentary correction to same repurchase. No new completed financing, spot BTC sales, terms, allocation or lender identified."
+        },
+        {
+          "review_date": "2026-12-04",
+          "disclosure_date": "2026-12-02",
+          "source_8k": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+          "borrowings_date": "2026-11-30",
+          "withdrawal_cutoff_utc": "2026-11-25T22:00:00Z",
+          "all_outstanding_holders_exercised_as_reported": true,
+          "issuer_reported_old_liens_released": true,
+          "scope": "Terms and aggregate cash deposit disclosed for the same financing and payoff, not another event."
+        },
+        {
+          "review_date": "2026-12-04",
+          "source": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/ex_1053229.htm",
+          "locators": [
+            "Sections 5.4(e) and 5.6",
+            "Schedules 2 and 4"
+          ],
+          "blockchain_com_facility_initial_ltv_pct": 74,
+          "blockchain_com_facility_liquidation_ltv_pct": 87,
+          "blockchain_com_facility_margin_call_ltv_pct": null,
+          "price_decline_pct_conditionally_implied": 14.94,
+          "actual_margin_call_or_realization_verified": false,
+          "scope": "Filed thresholds and stress sensitivity only; no live collateral or payoff change established."
+        },
+        {
+          "review_date": "2026-12-05",
+          "report_date": "2026-12-04",
+          "source": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
+          "source_type": "Reuters report quoting one unnamed person",
+          "reported_margin_call_transfer_usd": 25000000,
+          "issuer_or_lender_confirmed": false,
+          "denomination_or_application_verified": false,
+          "verified_liquidation": false,
+          "scope": "Not included in verified cash, repayment or loss totals."
+        }
+      ],
+      "issuer_reported_trustee_or_paying_agent_deposit_usd": 883505000,
+      "actual_new_financing_usd": 450000000
     }
   ],
   "no_cash_flow_total": true

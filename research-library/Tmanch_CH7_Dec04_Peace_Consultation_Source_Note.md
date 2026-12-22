@@ -1,0 +1,9 @@
+# December 4 Ukraine peace and security consultation
+
+**J20-2026-177.** The [European Council release](https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/) and [UK publication](https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation) document the same consultation, not two actions. Ukraine, the EU, NATO and France, Germany, Italy, Poland and the UK participated alongside U.S. representatives Steve Witkoff, Jared Kushner and Gen. Alexus Grynkewich. The participant statement reports review of postwar security guarantees and calls on Russia to agree to a date for substantive talks involving Ukraine, Russia, the U.S. and Europe. It does not enumerate signed obligations or include a Russian assent.
+
+**Who benefits:** The meeting is affirmative evidence that Ukraine and European allies were included in this consultation with Washington, and that the issuing participants publicly put sovereignty and security guarantees on the agenda. It does not negate separate implementation delays, imply who will be in every meeting, or establish a Russian commitment, ceasefire, enforcement terms, or a U.S. signature on a binding guarantee. Compare J20-115 (Berlin coordination), J20-167 (distinct delivery and approval record) and J20-175–176 (separate child-tracing and diplomatic measures). Unscored.
+
+## December 9 follow-up
+
+[J20-2026-197](Tmanch_CH7_Dec09_E8_Consultation_Source_Note.md) is the later Ukraine–U.S.–E8 working call, reported by Ukraine's negotiator. Keep this December 4 participant statement, the December 9 call, and still-prospective Brussels technical work distinct. None of these records shows a signed guarantee or appropriation.
