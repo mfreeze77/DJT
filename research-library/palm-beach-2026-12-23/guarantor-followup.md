@@ -69,3 +69,8 @@ Priority targets: docket report (November 1, 2004–January 31, 2005); C.P. 1506
 | Vol VII complete public PDF | b83284a4b7830aa7aa2309828e17225a74a307f60b518bfd18fd5845091b40a4 | [physical pp134–135](2005-CFO-interview-valuation-selected-pages.pdf), SHA-256 8447540c05358bcc61a1d0ab3503fb6613a3df088136d1a3e6603bc83e4a9010 |
 
 The court exhibits bear historical confidentiality markings but are already published in the litigation archive. Selected pages only preserve transaction-relevant financial context; full original volumes are linked. The evidence determines whether the hypothesis survives: the original guarantor, final cash disbursement, actual acquisition-source equity, and buyer's verified wire remain open. Neither this transaction nor any Russian connection to the guarantee is established as money laundering.
+
+
+## Retained original-source acquisition
+
+[Source manifest](source-acquisitions/source-manifest.json) binds the original SEC document bytes (lossless gzip) and visually inspected Weiser letter page 77 to public URLs and hashes, with the complete appendix hash retained. The selected page is a derivative of the public court filing, not a new bank statement.

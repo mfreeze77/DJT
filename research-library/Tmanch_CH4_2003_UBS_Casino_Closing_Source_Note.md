@@ -16,3 +16,8 @@ $11.7M is 78% of $15M face value, not necessarily 78% of actual acquisition pric
 [Guarantor follow-up](palm-beach-2026-12-23/guarantor-followup.md#1a-september-2004-cash-availability-and-later-casino-cash-contribution) documents $55M personal-funds representation by Trump and successor-company cash-flow evidence in May–June 2005. Notes contributed/canceled are not additional cash. This is a separate funding event and no foreign or Russian state remitter identified. The two 2003 closing events demonstrate concurrent personal borrowing and a contractual cash/equity disposition, not Russian funding, the source of the 2005 cash contribution or the identity of the Palm Beach cash remitter.
 
 Next evidence: original UBS affiliate agreement, exact issue price and settlement confirmation for Trump's purchase, bank credit/receiver record for the old-note sale, repayment dates and source of funds. No outreach or paid requests. No change to RF-015 or Russian-linked counted gross flows.
+
+
+## Archived original records
+
+See the [original-source manifest](palm-beach-2026-12-23/source-acquisitions/source-manifest.json) for the retained original EDGAR bytes and SHA-256 hashes. The files are compressed losslessly; unpack to recover the original bytes. No duplicate financial flow is created by retaining them.
