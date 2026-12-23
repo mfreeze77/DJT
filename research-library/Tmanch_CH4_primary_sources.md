@@ -292,3 +292,12 @@ No claim should be upgraded from allegation to fact merely because it appears in
 - **PS4-032:** Felix Sater, House Intelligence Committee testimony, December 20, 2017, pp. 118–119. [Official transcript](https://intelligence.house.gov/uploadedfiles/felix_sater_testimony_dec_20_2017.pdf). Primary witness account of direct negotiation and later role, not a committee merits finding. Retained PDF and cited pages visually inspected.
 - **PS4-033:** Jeff Horwitz/AP, December 4, 2015, [KSL reproduction](https://www.ksl.com/article/37620475). Reported interview; company-side account, not underlying corporate records.
 - **PS4-034:** Washington Post, May 17, 2016, [reported company response](https://www.washingtonpost.com/politics/former-mafia-linked-figure-describes-association-with-trump/2016/05/17/cec6c2c6-16d3-11e6-aa55-670cabef46e0_story.html). Same Garten source as PS4-033, not an additional independent witness. See the source note for the bounded qualification.
+
+
+## December 23, 2026 — contemporaneous casino transaction control
+
+See [source note](Tmanch_CH4_2003_UBS_Casino_Closing_Source_Note.md).
+- **PS4-035:** [March 19, 2003 note purchase agreement Ex.10.8 §1](https://www.sec.gov/Archives/edgar/data/943320/000119312503005442/dex108.htm). Exact contracted cash wire assuming March 25 closing and 1,500 preferred shares; not actual banking record.
+- **PS4-036:** [S-1/A p.73](https://www.sec.gov/Archives/edgar/data/1063882/000119312503022038/ds1a.htm) and [S-4](https://www.sec.gov/Archives/edgar/data/1226933/000119312503016762/ds4a.htm). Actual new note purchase and partial affiliate loan; old-note sale corroborated, no source-of-funds trace.
+- **PS4-037:** [2004 bankruptcy disclosure pp.36–37](https://www.sec.gov/Archives/edgar/data/1006918/000119312504219267/dex22.htm), [later disclosure](https://www.sec.gov/Archives/edgar/data/943322/000119312505073005/dex99t3e1.htm). Same disclosed Cayman branch loan and reported repayment, not bank evidence or unrelated loan.
+- **PS4-038:** [2003 10-K](https://www.sec.gov/Archives/edgar/data/1226932/000119312504053697/d10k.htm). Rounded cash-and-equity terms, no precise wire confirmation.
