@@ -64,3 +64,7 @@ NYT and mortgage together make an approximately half-equity/half-debt acquisitio
 2. Record loan and discharge as domestic property-finance stages in a separate transaction ledger, not foreign-source flows. Use dates from instruments rather than reported dates.
 3. Acquire $20M promissory note, signed guaranty (if any), lender §43 submissions, title file FT51-FT0000010973, payoff, closing statement; bank ownership and contemporaneous loan participation/guarantee identify separately. No external outreach performed.
 4. Find original November10 contract and December2 court order; reconcile deposit/stalking-horse fee, net closing amount; independently verify family-sale proceeds and January cash remitter. Acquire 2008 buyer closing/wire evidence, due diligence, contemporaneous appraisals and renovation invoices.
+
+## December 23 follow-up: contemporaneous liquidity and guarantor search
+
+See [guarantor follow-up](guarantor-followup.md) and [historical financial context](historical-financial-context.csv). Newly acquired public court exhibits document the unaudited 2004 liquidity compilation and CFO's 2005 valuation representation. The signed guaranty is still unlocated; the note identifies specific court archive requests and the limits of the negative UCC search.
