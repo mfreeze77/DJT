@@ -1,0 +1,8 @@
+csv_row,start_id,start_name,end_id,end_name,relationship,link,start_date,end_date,status,source_dataset
+80090,11000214,ILEX FIDUTRUST SA,10103334,XITRANS FINANCE LTD.,intermediary_of,intermediary of,,,,Panama Papers
+1135679,13011230,Dmitry Rybolovlev,10103334,XITRANS FINANCE LTD.,officer_of,beneficiary of,,,,Panama Papers
+1268698,12139349,Merco Trustees Limited as Trustees of The Virgo Trust,10103334,XITRANS FINANCE LTD.,officer_of,shareholder of,13-JUN-2005,,,Panama Papers
+1268699,12039832,the bearer,10103334,XITRANS FINANCE LTD.,officer_of,shareholder of,02-MAY-2002,05-MAY-2003,,Panama Papers
+1268700,12108244,Monsieur D. Rybolovlev,10103334,XITRANS FINANCE LTD.,officer_of,shareholder of,05-MAY-2002,13-JUN-2005,,Panama Papers
+1569631,80063035,Epstein - Jeffrey E,82004676,"Liquid Funding, Ltd.",officer_of,director of,09-NOV-2001,30-MAR-2007,Resigned,Paradise Papers - Appleby
+1569642,80063035,Epstein - Jeffrey E,82004676,"Liquid Funding, Ltd.",officer_of,chairman of,09-NOV-2001,19-MAR-2007,Resigned,Paradise Papers - Appleby

@@ -68,3 +68,7 @@ NYT and mortgage together make an approximately half-equity/half-debt acquisitio
 ## December 23 follow-up: contemporaneous liquidity and guarantor search
 
 See [guarantor follow-up](guarantor-followup.md) and [historical financial context](historical-financial-context.csv). Newly acquired public court exhibits document the unaudited 2004 liquidity compilation and CFO's 2005 valuation representation. The signed guaranty is still unlocated; the note identifies specific court archive requests and the limits of the negative UCC search.
+
+## Offshore crosswalk and 2008 loan-balance confirmation
+
+See [offshore and bank crosswalk](offshore-crosswalk/offshore-and-bank-crosswalk.md), [financial and entity crosswalk CSV](offshore-crosswalk/financial-and-entity-crosswalk.csv), and underlying ICIJ checks. The Swiss Federal Supreme Court ties County Road Property LLC to the provisional asset-seizure record and names bank relationships, while the 2008 compiled SFC identifies $20M principal, 6% interest and $700K escrow. Neither identifies the January 2005 guarantor. No external outreach or paid requests authorized.

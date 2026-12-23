@@ -1,0 +1,23 @@
+id,event_date_or_scope,subject,object,relationship_or_measure,amount,unit,evidence_type,source_locator,limit
+PB-XW-001,2005-01-05,Trump Properties LLC,City National Bank of Florida,mortgage principal,20000000,USD,county mortgage,PR85 county/20050011799_mortgage.pdf,Not guarantor or actual draw
+PB-XW-002,2008-06-30,Trump Properties LLC,City National mortgage (property-linked),outstanding principal,20000000,USD,Weiser compilation,House Oversight GSA_Cummings_006938,Same loan; do not add to original face
+PB-XW-003,2008-06-30,Trump Properties LLC,City National mortgage (property-linked),reported annual interest rate,6,percent,Weiser compilation,House Oversight GSA_Cummings_006938,Not actual historical payments
+PB-XW-004,2008-06-30,Trump Properties LLC,Unspecified escrow holder,escrow and reserve deposit,700000,USD,Weiser compilation,House Oversight GSA_Cummings_006938,No account or release known
+PB-XW-005,2008-07-15,County Road Property LLC,Trump Properties LLC,recorded consideration,95000000,USD,deed (not wire),PR85 county/20080266495_warranty-deed.pdf,"RF-015 existing gross, not incremental"
+PB-XW-006,2002-05-02,Dmitry Rybolovlev,Xitrans Finance Ltd,original bearer certificate holder,,,BVI judicial account and ICIJ,BVIHCV 2008/403 para 2; ICIJ 10103334,Certificate replaced May 2003; ICIJ role dates overlap
+PB-XW-007,2003-09,Xitrans Finance Ltd,Treehouse Capital Inc,wholly owned subsidiary,,,BVI judicial account,BVIHCV 2008/403 para 4,"Yacht contract/payment purpose, not mortgage"
+PB-XW-008,2005-06-02,Dmitry Rybolovlev,Virgo Trust,settlor/protector/principal beneficiary,,,Swiss Federal Supreme Court,"5A_259/2010 facts C, 7.3.3.1",After January loan
+PB-XW-009,2005-06-02,Dmitry Rybolovlev,Aries Trust,settlor/protector/principal beneficiary,,,Swiss Federal Supreme Court,"5A_259/2010 facts C, 7.3.3.1",After January loan
+PB-XW-010,2005-06-02,Merco Trustees Ltd,Virgo Trust,trustee,,,Swiss Federal Supreme Court,5A_259/2010 facts C,Not guarantor of Trump note
+PB-XW-011,2005-06-02,Montrago Trustees Ltd,Aries Trust,trustee,,,Swiss Federal Supreme Court,5A_259/2010 facts C,Not guarantor of Trump note
+PB-XW-012,2005-06-13,Merco Trustees Ltd as Virgo trustee,Xitrans Finance Ltd,shareholder,,,ICIJ Panama Papers,10103334 / 12139349,Role date not transfer of cash
+PB-XW-013,2005-06-02+,Rybolovlev trusts,Xitrans Finance Ltd; Treehouse Capital Inc,special company obligation support mechanism,,,Swiss Federal Supreme Court,5A_259/2010 7.3.3.1,No executed Trump or County Road guarantee identified; designation exact date unspecified
+PB-XW-014,2006-08-11,Talasea Ltd,BVI,incorporation,,,ICIJ Panama Papers,10121832,Post-2005
+PB-XW-015,2006-10-03,Montrago Trustees Ltd,Talasea Ltd,shareholder,,,ICIJ Panama Papers,12131378 / 10121832,No payment
+PB-XW-016,,Pictet & Cie (Europe) S.A.,Talasea Ltd,intermediary,,,ICIJ Panama Papers,11005266 / 10121832,No bank account or wire shown
+PB-XW-017,2010-03-04,County Road Property LLC,Rybolovlev trust-linked assets,named in provisional seizure order,,,Swiss Federal Supreme Court recites Cantonal order,"5A_259/2010 facts D, 2.3.2",Not final ownership finding or wire
+PB-XW-018,2010-litigation,Dmitry Rybolovlev,Marfin Popular Bank Public Co Ltd / Laiki Bank,acknowledged accounts,,,Swiss Federal Supreme Court,5A_259/2010 2.3.1,"Dates opened, 2008 remitter unknown"
+PB-XW-019,2010-litigation,Dmitry Rybolovlev,Citibank N.A. England / Citi Private Bank,acknowledged account,,,Swiss Federal Supreme Court,5A_259/2010 2.3.1,"Dates opened, 2008 remitter unknown"
+PB-XW-020,,Xitrans Finance Ltd,"Standard Chartered Bank, Jersey",account reported,,,Le Monde reporting on Panama Papers,2016-04-07 article linked in note,Underlying account record absent; no payment or guarantee
+PB-XW-021,2001-11-09,Jeffrey E Epstein,Liquid Funding Ltd,director/chairman,,,ICIJ Paradise Papers + publisher reporting,80063035 / 82004676,No mansion loan nexus
+PB-XW-022,2005-10-11,Fieldstone Investment Corp,Liquid Funding Ltd,guarantee of subsidiary repo obligations,,,SEC exhibit,a06-2061_1ex10d24b.htm,"Different borrower, timing and beneficiary"

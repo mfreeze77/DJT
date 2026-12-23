@@ -1,0 +1,4 @@
+csv_row,start_id,start_name,end_id,end_name,rel_type,link,start_date,end_date,source_dataset
+100422,11005266,PICTET & CIE (EUROPE) S.A.,10121832,TALASEA LIMITED,intermediary_of,intermediary of,,,Panama Papers
+250219,240221439,MIKHAIL SAZONOV,240210945,GETTRANSPORT LIMITED,officer_of,Beneficial Owner,12-APR-2017,,
+1293974,12131378,MONTRAGO TRUSTEES LIMITED,10121832,TALASEA LIMITED,officer_of,shareholder of,03-OCT-2006,,Panama Papers
