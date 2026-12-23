@@ -1,0 +1,15 @@
+id,as_of_date,subject,measure,amount_usd,evidence_type,scope,source_locator,limitations
+PB-CONTEXT-01,2004-06-30,DJT statement of financial condition,cash,156000000,compiled management balance,personal plus operating entities,"Vol XI p95, p97",Not actual closing or unrestricted cash
+PB-CONTEXT-02,2004-06-30,DJT statement of financial condition,escrow/reserves,16700000,compiled management balance,separate reserves,Vol XI p95,Not unrestricted cash; do not add
+PB-CONTEXT-03,2004-06-30,DJT statement of financial condition,marketable THCR securities,72800000,compiled management balance,securities,Vol XI p95,Not cash
+PB-CONTEXT-04,2004-06-30,DJT statement of financial condition,assets,3929300000,compiled management balance,aggregate,Vol XI p95,Not cash
+PB-CONTEXT-05,2004-06-30,DJT statement of financial condition,liabilities,420200000,compiled management balance,aggregate,Vol XI p96,Reported liabilities not audited
+PB-CONTEXT-06,2004-06-30,DJT statement of financial condition,net worth,3509100000,compiled management balance,aggregate,Vol XI p96,Not cash
+PB-CONTEXT-07,2005-01-05,Trump Properties LLC,recorded mortgage face,20000000,recorded instrument,City National Bank of Florida,Mortgage in existing transaction archive,Not disbursement or named guarantee
+PB-CONTEXT-08,2005-01-06,Trump Properties LLC,acquisition consideration,41350000,recorded consideration,estate,Deed in existing transaction archive,Not net cash or closing statement
+PB-CONTEXT-09,2005-01-06,Trump Properties LLC,price minus face mortgage,21350000,computed difference,not proven own cash,PB-CONTEXT-08 minus PB-CONTEXT-07,Excludes expenses and assumes face draw
+PB-CONTEXT-10,2005-04-21,CFO interview notes,cash claim,500000000,reported management representation,definition unreconciled,Vol VII p134,Not independently verified or additive
+PB-CONTEXT-11,2005-04-21,CFO interview notes,new Palm Beach estate valuation,100000000,reported management valuation,new estate,Vol VII p135,Not independent appraisal or cash
+PB-CONTEXT-12,2005-06-30,2007 Trump deposition re Ex.42,cash claim,117000000,attributed statement re absent letter,definition unreconciled,Deposition p167 and p169,Original 2005 compilation/letter missing
+PB-CONTEXT-13,2005-12-31,City National Bank of Florida,Tier 1 capital,248500000,OCC report,later lender-level capital,OCC CRA p8,Not loan limit or approval
+PB-CONTEXT-14,2008-07-15,Trump Properties LLC to Xitrans,sale consideration,95000000,recorded consideration,estate,Deed in existing transaction archive,Not net proceeds or verified wire
