@@ -615,3 +615,8 @@ Recommended formulation:
 # October 20, 2026 — Dated notice and personal continuation
 
 The [post-notice source supplement](Tmanch_CH4_Oct20_Post_Notice_Source_Note.md) and CH4-TRUMP-SATER-POSTNOTICE-041 add a narrower, stronger finding to section 6: the 2007 deposition establishes notice; Sater's later official testimony attributes the subsequent arrangement directly to Trump. This does not resolve complete knowledge from the beginning, the different question retained in CH4-TRUMP-SATER-KNOWLEDGE-006. Company-side explanation and response are preserved in the supplement. No prior claim row or financial total is replaced.
+
+
+# December 23, 2026 — 2003 personal financing comparison
+
+[CH4-UBS-CASINO-042 and CH4-CASINO-NOTE-SALE-043](Tmanch_CH4_2003_UBS_Casino_Closing_Source_Note.md) add a documented approximately $11.7M bank-affiliate loan for the $15M face new-note acquisition and a simultaneous old-note sale with $2,882,455 contracted cash and $15M preferred-stock liquidation preference. The earlier 2004 filing reports loan repayment. Neither the exact issue price nor the flow between the two closing accounts is established. This is a non-Russian-specific counterexample to inferring money source from a financing relationship alone. It does not amend RF-015 gross flows.
