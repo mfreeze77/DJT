@@ -840,6 +840,16 @@ Until the ledger is complete, claims about which source “saved” Trump should
 
 ---
 
+# S50–S54 — signed Taj voting covenant and merger vintage reconciliation
+
+**Source type:** Five original SEC full submissions, inspected and hashed. [Exact source register and scoped evidence](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md#additional-exact-originals-retrieved).
+
+**Supports:** March 1994 proposal abandoned rather than completed; October 1995 executed Taj agreement identifies the same Bermuda Hamilton LP/GP/signing president as June Castle option (supersedes the earlier 1995 same-name-only limitation); separate aggregate covenant payment of USD 701,840; reported Class A sale without price; completed April 1996 aggregate merger consideration with discrepant election vintages, and 1991 origin of Class A/B creditor shares.
+
+**Does not support:** Original March 1994 signatory/lot acquisition, beneficial capital origin, identification of the later FINRA corporation as successor, bank or holder-specific remittance, fulfillment of contingent fee, criminality, or new Russia-linked cash. Source amounts and instrument face are not additive.
+
+---
+
 ## Related files
 
 - [Main Chapter 3](Tmanch_CH3.md)
