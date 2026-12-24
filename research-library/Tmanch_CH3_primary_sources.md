@@ -823,6 +823,21 @@ Until the ledger is complete, claims about which source “saved” Trump should
 
 ---
 
+# S31–S34 — Castle option, capital contribution and PIK source follow-up
+
+**Source type:** Original NJ Casino Control Commission quarterly returns (1995 and 1996), original Taj annual report preserved by Washington Post (1993), SEC FY2003 10-K.
+**Stable locations and exact page hashes:** [December 24 Castle source note](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md#original-source-register).
+
+## Supports
+- Corporate-reported USD 5M contribution for debt service, separately from purchase accounting.
+- Aggregate option consideration, exercise price and instrument face; conflicting note-interest values retained.
+- Later cancellation without payment and a same-name Hamilton Taj restructuring lead.
+
+## Does not support
+- A named originating bank or foreign beneficial investor, personal receipt, proven lot-by-lot PIK continuity, or identity of the two same-name Hamilton observations.
+
+---
+
 ## Related files
 
 - [Main Chapter 3](Tmanch_CH3.md)
