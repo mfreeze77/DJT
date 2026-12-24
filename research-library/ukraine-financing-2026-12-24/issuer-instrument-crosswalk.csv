@@ -1,0 +1,5 @@
+id,as_of_date,issuer,identifier_kind,existing_record_ids,source_url,limitations
+"P515601","2026-12-16","World Bank","project identifier","J20-2026-249","https://documents1.worldbank.org/curated/en/099102726042526428/pdf/P515601-e1317dc9-8843-4130-9bd2-32324bfbe605.pdf#page=2","Project, not a loan or payee"
+"K0970-UA","2026-12-16","IBRD","loan agreement identifier","J20-2026-249","https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099121626091524882","USD 500M loan; separate grant, no draw"
+"TF0D3643","2026-12-16","World Bank URTF","grant agreement identifier","J20-2026-249","https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099121626091518667","USD 25M grant; no draw"
+"OPIC-9000031975","2017","OPIC","public summary identifier 9000031975","J20-2026-248","https://www.dfc.gov/sites/default/files/2019-08/9000031975.pdf","Earlier proposed insurance; no established contract continuity"
