@@ -1,0 +1,7 @@
+id,identifier_type,identifier,scope,as_of_date,source_id,existing_record_ids,limitations
+"CH3-CASTLE-ID-01","SEC accession","0000899140-95-000116","SEC/issuer filing","1995-06-27","CH3-CASTLE-S35","CH3-CASTLE-1995-10","Filing identifier; sequence 3 EX-10"
+"CH3-CASTLE-ID-02","SEC accession","0000770618-96-000014","SEC/issuer filing","1996-08-09","CH3-CASTLE-S36","CH3-CASTLE-1996-03","Filing identifier"
+"CH3-CASTLE-ID-03","NJ Appellate Division case","A-1245-95T3","NJ court docket","1996-07-23","CH3-CASTLE-S37","CH3-CASTLE-1996-21","Consolidated docket; not a transaction ID"
+"CH3-CASTLE-ID-04","NJ Appellate Division case","A-1246-95T3","NJ court docket","1996-07-23","CH3-CASTLE-S37","CH3-CASTLE-1996-21","Consolidated docket; not a transaction ID"
+"CH3-CASTLE-ID-05","FINRA firm CRD","29418","Hamilton Partners Limited","","CH3-CASTLE-S38","CH3-CASTLE-1996-22","Corporation profile identifier; do not force match to Bermuda LP"
+"CH3-CASTLE-ID-06","SEC broker-dealer registration","8-44309","Hamilton Partners Limited","","CH3-CASTLE-S38","CH3-CASTLE-1996-22","Corporation profile identifier; do not force match to Bermuda LP"
