@@ -29,3 +29,7 @@ The [SpaceX December congressional briefing, pp. 1–2](https://content.spacex.c
 ## J20-2026-204 — holiday pause: implementation contested
 
 [Dec. 23 Ukrainian presidency address](https://www.president.gov.ua/en/news/sogodni-vvecheri-o-23-j-za-kiyevom-maye-pochatisya-pershij-e-107945) confirms readiness for the agreed holiday pause, conditioned on reciprocity. [Dec. 24 joint European statement](https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/) welcomes the three agreed intervals, calls for continuous pause through Jan. 8 and offers participation with the U.S., Ukraine and Russia. [AP Dec. 24](https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482) describes competing allegations of violations; no independently adjudicated compliance, extension, safe passage, additional exchange or delivery verified. This updates existing event rather than recording duplicate pause. Humanitarian benefit depends on actual observance; U.S. diplomacy and European participation are affirmative evidence of stated intent, not proof of peace.
+
+## Additional verified December 24 financing stages
+
+See [water recovery grant and official procurement](Tmanch_CH7_Dec24_Ukraine_Water_Recovery_Note.md) (J20-2026-252) and the recipient corroboration for existing J20-2026-242/243. No duplicate commitments or receipts.
