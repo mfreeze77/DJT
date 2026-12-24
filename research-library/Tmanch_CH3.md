@@ -155,6 +155,8 @@ The transaction nevertheless demonstrates a structural fact independent of the l
 
 > A distressed privately controlled Trump asset entered a public-company structure, Trump received publicly convertible value, and public shareholders and creditors assumed exposure to the acquired property and its liabilities.
 
+**December 24 primary-return follow-up:** [Castle cash and PIK source note](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md) and [typed observation register](castle-1996-2026-12-24/historical-financial-context.csv) identify the separate November 1996 USD 5M corporate contribution for debt service, USD 38.7M May 1996 Hamilton option exercise for USD 59.3M PIK face, and USD 196.109M noncash acquisition adjustment. The original 1995 and 1996 returns disagree by USD 18,000 on the May 1995 noncash coupon; the original amount reconciles to the later comparative total. No bank upstream of the corporate contribution or Hamilton beneficial owner established. These records clarify the domestic public-company funding mechanism without an inferred Russian flow or personal cash receipt.
+
 ## 3.4 Public investors absorbed substantial risk
 
 The company’s stock traded as high as $35.50 during the second quarter of 1996. By March 25, 1997, it had traded as low as $8.75. The company later accumulated recurring losses and again required restructuring.
