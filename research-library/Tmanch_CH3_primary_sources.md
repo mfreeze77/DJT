@@ -850,6 +850,16 @@ Until the ledger is complete, claims about which source “saved” Trump should
 
 ---
 
+# S60–S71 — Castle proxy, parent-company vote, collateral and later Hamilton custody chronology
+
+**Source type:** Original SEC proxy versions, parent-company 10-Q and 8-K, Federal Register official waiting-period notices, Indiana Commission minutes, original ORIX/Goldman filings, and FINRA historical records; one explicitly identified press comparison. [Exact source pins and caveats](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md#dec-26-primary-proxy-vote-collateral-and-records-custody-chronology).
+
+**Supports:** revised cumulative option consideration, distinct valuation/debt/equity and modeled cash legs, actual common and Class B vote counts; signed collateral schedules and issuer/class certificate identifiers; distinct federal waiting-period stages, Indiana no-action review, and later 1997 asset-business succession and subsequent corporate names. Dated ORIX interests and NASD docket references are scoped, not a current or 1995 owner register.
+
+**Does not support:** separate unaffiliated voter tallies, exact warrant-agent settlement, personal-creditor release amounts, new Russia-linked flows, bank-traced capital origin, acquisition price for Goldman asset transfer, or legal continuity of the earlier Hamilton LP with later entities. No cash totals from valuation or collateral; original issuer-reported closing amount retained.
+
+---
+
 ## Related files
 
 - [Main Chapter 3](Tmanch_CH3.md)
