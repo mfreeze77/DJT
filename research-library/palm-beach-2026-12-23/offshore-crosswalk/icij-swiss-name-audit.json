@@ -1,0 +1,280 @@
+{
+  "name_patterns": {
+    "madura": "\\bmadura\\s+holding",
+    "jamari": "\\bjamari\\s+holding",
+    "destriero": "\\bdestriero\\s+investment",
+    "aquagem": "\\baquagem\\s+investment",
+    "white_garden": "\\bwhite\\s+garden\\b",
+    "dr_holding": "\\bdr\\s+holding\\b",
+    "ribovax": "\\bribovax\\b",
+    "uralkali": "\\buralkali\\b",
+    "aries_trust": "\\baries\\s+trust\\b",
+    "montrago": "\\bmontrago\\b",
+    "talasea": "\\btalasea\\b",
+    "marfin": "\\bmarfin\\b",
+    "laiki": "\\blaiki\\b",
+    "citibank_or_citi_private": "\\b(citibank|citi\\s+private\\s+bank)\\b",
+    "standard_chartered": "\\bstandard\\s+chartered\\b",
+    "pictet": "\\bpictet\\b",
+    "blancaflor": "\\bblancaflor\\s+investment",
+    "gettransport": "\\bgettransport\\b"
+  },
+  "counts": {
+    "madura": 2,
+    "jamari": 0,
+    "destriero": 0,
+    "aquagem": 0,
+    "white_garden": 7,
+    "dr_holding": 0,
+    "ribovax": 0,
+    "uralkali": 3,
+    "aries_trust": 4,
+    "montrago": 2,
+    "talasea": 1,
+    "marfin": 3,
+    "laiki": 1,
+    "citibank_or_citi_private": 42,
+    "standard_chartered": 208,
+    "pictet": 52,
+    "blancaflor": 1,
+    "gettransport": 2
+  },
+  "comparisons": {
+    "xitrans__madura": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__jamari": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__destriero": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__aquagem": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__white_garden": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__dr_holding": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__ribovax": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__uralkali": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__aries_trust": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__montrago": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__talasea": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__marfin": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__laiki": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__citibank_or_citi_private": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__standard_chartered": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__pictet": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__blancaflor": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "xitrans__gettransport": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__madura": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__jamari": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__destriero": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__aquagem": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__white_garden": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__dr_holding": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__ribovax": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__uralkali": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__aries_trust": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__montrago": {
+      "direct_crossing_pairs": [
+        [
+          "10121832",
+          "12131378"
+        ]
+      ],
+      "shared_neighbors_excluding_seed_groups": [
+        "14025405"
+      ]
+    },
+    "talasea_montrago__talasea": {
+      "direct_crossing_pairs": [
+        [
+          "12131378",
+          "10121832"
+        ]
+      ],
+      "shared_neighbors_excluding_seed_groups": [
+        "11005266"
+      ]
+    },
+    "talasea_montrago__marfin": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__laiki": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__citibank_or_citi_private": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__standard_chartered": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__pictet": {
+      "direct_crossing_pairs": [
+        [
+          "10121832",
+          "11005266"
+        ]
+      ],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__blancaflor": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "talasea_montrago__gettransport": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__madura": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__jamari": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__destriero": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__aquagem": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__white_garden": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__dr_holding": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__ribovax": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__uralkali": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__aries_trust": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__montrago": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__talasea": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__marfin": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__laiki": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__citibank_or_citi_private": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__standard_chartered": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__pictet": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__blancaflor": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "liquid_funding__gettransport": {
+      "direct_crossing_pairs": [],
+      "shared_neighbors_excluding_seed_groups": []
+    }
+  },
+  "limits": "Name candidates not verified identity; public graph edges are not cash transfers. Swiss judgment and ICIJ use distinct scopes; address and intermediary overlap not payment."
+}

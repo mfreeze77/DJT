@@ -1,0 +1,389 @@
+{
+  "publisher": "International Consortium of Investigative Journalists Offshore Leaks Database",
+  "archive_sha256": "9d8925dc0afee6fdc712eef1c01943e1fc087c95146ff0c3ff1f8289766d2f71",
+  "generation_marker": [
+    "GENERATED_ON_20261207.txt"
+  ],
+  "node_rows": {
+    "nodes-entities.csv": 814344,
+    "nodes-officers.csv": 771314,
+    "nodes-addresses.csv": 402245,
+    "nodes-intermediaries.csv": 26768,
+    "nodes-others.csv": 2989
+  },
+  "relationship_rows": 3339264,
+  "name_patterns": {
+    "rybolovlev": "rybolovlev|ribolovlev|rybolowlew|ribolowlew",
+    "xitrans": "\\bxitrans\\b",
+    "merco_trustees": "\\bmerco trustees\\b",
+    "virgo_trust": "\\bvirgo trust\\b",
+    "ilex_fidutrust": "\\bilex fidutrust\\b",
+    "county_road_property": "\\bcounty road propert",
+    "trump_properties": "\\btrump propert",
+    "donald_trump_or_org": "\\b(donald (?:j )?trump|trump donald|trump organi[sz]ation)\\b",
+    "city_national_lender": "\\bcity national (bank|mortgage|bancshare)",
+    "city_national_broad": "\\bcity national\\b",
+    "abess": "\\babess\\b",
+    "jeffrey_epstein": "\\b(jeffrey|jeffery|jeff)\\b.{0,20}\\bepstein\\b|\\bepstein\\b.{0,20}\\b(jeffrey|jeffery|jeff)\\b",
+    "gosman": "\\bgosman\\b",
+    "luzinski": "\\bluzinski\\b",
+    "maison": "\\bmaison de l amit",
+    "deutsche_bank": "\\bdeutsche bank\\b",
+    "bayrock": "\\bbayrock\\b",
+    "sater": "\\b(felix sater|sater felix)\\b",
+    "treehouse_capital": "\\btreehouse capital\\b",
+    "ringham_investment": "\\bringham investment\\b",
+    "accent_delight": "\\baccent delight\\b",
+    "mei_invest": "\\bmei invest\\b",
+    "sazonov": "\\b(mikhail sazonov|sazonov mikhail)\\b",
+    "liquid_funding": "\\bliquid funding\\b",
+    "bouvier": "\\b(yves bouvier|bouvier yves)\\b"
+  },
+  "name_match_counts": {
+    "rybolovlev": 2,
+    "xitrans": 1,
+    "merco_trustees": 2,
+    "virgo_trust": 3,
+    "ilex_fidutrust": 3,
+    "county_road_property": 0,
+    "trump_properties": 0,
+    "donald_trump_or_org": 0,
+    "city_national_lender": 0,
+    "city_national_broad": 2,
+    "abess": 1,
+    "jeffrey_epstein": 1,
+    "gosman": 4,
+    "luzinski": 0,
+    "maison": 0,
+    "deutsche_bank": 50,
+    "bayrock": 5,
+    "sater": 0,
+    "treehouse_capital": 0,
+    "ringham_investment": 0,
+    "accent_delight": 0,
+    "mei_invest": 0,
+    "sazonov": 1,
+    "liquid_funding": 2,
+    "bouvier": 7
+  },
+  "core_node_ids": [
+    "10103334",
+    "12108244",
+    "12139349",
+    "13011230"
+  ],
+  "provider_candidate_ids": [
+    "11000214",
+    "13004752",
+    "13006593"
+  ],
+  "epstein_liquid_funding_ids": [
+    "80063035",
+    "82004676"
+  ],
+  "existing_veb_node_count": 28,
+  "core_company_degree": 5,
+  "ilex_intermediary_degree": 241,
+  "epstein_node_degree": 2,
+  "liquid_funding_node_degree": 21,
+  "comparison": {
+    "core__ilex_provider_candidates": {
+      "candidate_nodes": 3,
+      "direct_crossing_pairs": [
+        [
+          "10103334",
+          "11000214"
+        ]
+      ],
+      "shared_neighbor_ids": [
+        "10103334"
+      ],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__epstein_liquid_funding": {
+      "candidate_nodes": 2,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__epstein_liquid_funding": {
+      "candidate_nodes": 2,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__existing_veb_review": {
+      "candidate_nodes": 28,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__existing_veb_review": {
+      "candidate_nodes": 28,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__virgo_trust": {
+      "candidate_nodes": 3,
+      "direct_crossing_pairs": [
+        [
+          "10103334",
+          "12139349"
+        ]
+      ],
+      "shared_neighbor_ids": [
+        "10103334",
+        "14028281"
+      ],
+      "shared_neighbors_excluding_seed_groups": [
+        "14028281"
+      ]
+    },
+    "core_and_provider__virgo_trust": {
+      "candidate_nodes": 3,
+      "direct_crossing_pairs": [
+        [
+          "10103334",
+          "12139349"
+        ]
+      ],
+      "shared_neighbor_ids": [
+        "10103334",
+        "14028281"
+      ],
+      "shared_neighbors_excluding_seed_groups": [
+        "14028281"
+      ]
+    },
+    "core__county_road_property": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__county_road_property": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__trump_properties": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__trump_properties": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__donald_trump_or_org": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__donald_trump_or_org": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__city_national_lender": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__city_national_lender": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__city_national_broad": {
+      "candidate_nodes": 2,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__city_national_broad": {
+      "candidate_nodes": 2,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__abess": {
+      "candidate_nodes": 1,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__abess": {
+      "candidate_nodes": 1,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__jeffrey_epstein": {
+      "candidate_nodes": 1,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__jeffrey_epstein": {
+      "candidate_nodes": 1,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__gosman": {
+      "candidate_nodes": 4,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__gosman": {
+      "candidate_nodes": 4,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__luzinski": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__luzinski": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__maison": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__maison": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__deutsche_bank": {
+      "candidate_nodes": 50,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__deutsche_bank": {
+      "candidate_nodes": 50,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__bayrock": {
+      "candidate_nodes": 5,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__bayrock": {
+      "candidate_nodes": 5,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__sater": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__sater": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__treehouse_capital": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__treehouse_capital": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__ringham_investment": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__ringham_investment": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__accent_delight": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__accent_delight": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__mei_invest": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__mei_invest": {
+      "candidate_nodes": 0,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__sazonov": {
+      "candidate_nodes": 1,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__sazonov": {
+      "candidate_nodes": 1,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core__bouvier": {
+      "candidate_nodes": 7,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    },
+    "core_and_provider__bouvier": {
+      "candidate_nodes": 7,
+      "direct_crossing_pairs": [],
+      "shared_neighbor_ids": [],
+      "shared_neighbors_excluding_seed_groups": []
+    }
+  },
+  "limit": "Undirected neighborhood comparisons, not ownership or payment paths. Source graph includes generic addresses and agents; name homonyms unverified. No inferred identity or illegal activity. Name searches only over name/original_name/former_name."
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "Palm Beach County Property Appraiser public parcel detail",
+  "projection_only": true,
+  "records": [
+    {
+      "source_url": "https://pbcpao.gov/Property/Details?parcelId=50434314300000010",
+      "retrieved_utc": "2026-12-26T13:44:00Z",
+      "raw_html_sha256": "69f0bc840429df7a35e2083d95b80c3cd7f736d946fa91dc76ec51d5e5ef5fcb",
+      "raw_html_bytes": 168834,
+      "propertyDetail": {
+        "PCN": "50434314300000010",
+        "Subdivision": "NORTH COUNTY ROAD ESTATE PROPERTIES",
+        "LegalDesc": " NORTH COUNTY ROAD ESTATE PROPERTIES   LT 1"
+      },
+      "salesInfo_target_row": {
+        "SaleDate": "10/03/2017",
+        "Price": "37000000",
+        "Book": "29386",
+        "Page": "01997",
+        "SaleType": "WARRANTY DEED",
+        "ConfidentialFlag": "N",
+        "NoSalesInfo": null,
+        "OwnerName": "535 NORTH COUNTY ROAD LLC"
+      },
+      "source_row_count": 2,
+      "source_row_index_zero_based": 1,
+      "omitted_fields_note": "Unrelated personal/current-owner information and later sales excluded; field projection, not original HTML or deed."
+    },
+    {
+      "source_url": "https://pbcpao.gov/Property/Details?parcelId=50434314300000020",
+      "retrieved_utc": "2026-12-26T13:44:00Z",
+      "raw_html_sha256": "34780e839f124929bf8b8d489e3ab4173a29a44c6ee8794ea216bf3f1e9ad37d",
+      "raw_html_bytes": 154447,
+      "propertyDetail": {
+        "PCN": "50434314300000020",
+        "Subdivision": "NORTH COUNTY ROAD ESTATE PROPERTIES",
+        "LegalDesc": " NORTH COUNTY ROAD ESTATE PROPERTIES   LT 2"
+      },
+      "salesInfo_target_row": {
+        "SaleDate": "07/01/2019",
+        "Price": "37290000",
+        "Book": "30731",
+        "Page": "01715",
+        "SaleType": "WARRANTY DEED",
+        "ConfidentialFlag": "N",
+        "NoSalesInfo": null,
+        "OwnerName": "ACPB LLC"
+      },
+      "source_row_count": 2,
+      "source_row_index_zero_based": 1,
+      "omitted_fields_note": "Unrelated personal/current-owner information and later sales excluded; field projection, not original HTML or deed."
+    },
+    {
+      "source_url": "https://pbcpao.gov/Property/Details?parcelId=50434314300000030",
+      "retrieved_utc": "2026-12-26T13:44:00Z",
+      "raw_html_sha256": "dea980d06b04bd4447000ee3cf34c0c0a6bd8988f7c99f28a54c945f7e0148f8",
+      "raw_html_bytes": 152348,
+      "propertyDetail": {
+        "PCN": "50434314300000030",
+        "Subdivision": "NORTH COUNTY ROAD ESTATE PROPERTIES",
+        "LegalDesc": " NORTH COUNTY ROAD ESTATE PROPERTIES   LT 3"
+      },
+      "salesInfo_target_row": {
+        "SaleDate": "11/16/2016",
+        "Price": "34344900",
+        "Book": "28714",
+        "Page": "01032",
+        "SaleType": "WARRANTY DEED",
+        "ConfidentialFlag": "N",
+        "NoSalesInfo": null
+      },
+      "source_row_count": 2,
+      "source_row_index_zero_based": 1,
+      "omitted_fields_note": "Unrelated personal/current-owner information and later sales excluded; field projection, not original HTML or deed."
+    }
+  ]
+}
