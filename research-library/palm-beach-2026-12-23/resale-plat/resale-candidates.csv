@@ -1,0 +1,4 @@
+"id","lot","candidate_pcn","candidate_book_page","candidate_cfn","period","reported_amount_usd","source_url","status","limitation"
+"PB-RESALE-CAND-01","3","50-43-43-14-30-000-0030","28714:1032","20160409878","2016-11","34344900","https://floridaparcels.com/property/60/50434314300000030","secondary candidate","Different secondary entry $34344710; CFN not tied to exact book/page until original"
+"PB-RESALE-CAND-02","1","50-43-43-14-30-000-0010","29386:1997","","2017-10","37000000","https://floridaparcels.com/property/60/50434314300000010","secondary candidate","$259000 possible stamp-field duplicate; verify original"
+"PB-RESALE-CAND-03","2","50-43-43-14-30-000-0020","30731:1715","","2019-07","37290000","https://floridaparcels.com/property/60/50434314300000020","secondary candidate","Original deed and actual settlement unverified"
