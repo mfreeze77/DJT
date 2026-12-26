@@ -1,0 +1,7 @@
+id,as_of_date,issuer,identifier_kind,existing_record_ids,source_url,limitations
+"862861","2026-12-08","SEC EDGAR","issuer CIK, AI Financial Corp","J20-2026-164","https://www.sec.gov/Archives/edgar/data/862861/000149315226055736/form8-k.htm","Issuer identity, not WLF bank or wallet entity"
+"0001493152-26-055736","2026-12-08","SEC EDGAR","8-K accession","J20-2026-164","https://www.sec.gov/Archives/edgar/data/862861/000149315226055736/form8-k.htm","Item5.03 common split; no cash-out"
+"47089W203","2026-12-10","CUSIP","AIFC post-reverse-split common-stock CUSIP","J20-2026-164","https://www.sec.gov/Archives/edgar/data/862861/000149315226055736/form8-k.htm","Dated security ID, not transaction, cash or market value"
+"ECA2026-915","2026-12-08","Nasdaq Trader","equity actions alert identifier","J20-2026-164","https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-915","Confirms Dec10 change"
+"60410","2026-12-08","Options Clearing Corporation","information memo identifier","J20-2026-164","https://infomemo.theocc.com/infomemos?number=60410#page=1","Distinct from US Office of Comptroller of Currency"
+"AIFC1","2026-12-10","Options Clearing Corporation","adjusted option contract symbol","J20-2026-164","https://infomemo.theocc.com/infomemos?number=60410#page=1","Three new shares per contract, not new issuer ticker or holding"

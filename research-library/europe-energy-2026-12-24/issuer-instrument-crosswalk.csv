@@ -1,0 +1,10 @@
+id,as_of_date,issuer,identifier_kind,existing_record_ids,source_url,limitations
+"2026/261","2026-01-26","European Union","regulation identifier","J20-2026-254","https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng","Art3(2),4(3) LNG origin transition, not procurement or volume"
+"2026/1848","2026-07-24","European Union","regulation identifier","J20-2026-254","https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1848#page=13","Art1(11) replaces Art3rb terminal services scope"
+"833/2014#3rb","2027-01-01","European Union","regulation provision","J20-2026-254","https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1848#page=13","Restricted services, not supply award"
+"2026/2846","2026-12-17","European Union","regulation identifier","J20-2026-254","https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng","Comparator amendment; no new 3rb/3ra modification"
+"56020191C","2026-10-20","Belgian House","parliamentary question identifier","J20-2026-254","https://www.lachambre.be/doc/CCRI/html/56/ic479x.html","Minister's reported scope, not tender decision"
+"56 COM 479","2026-10-20","Belgian House","committee transcript identifier","J20-2026-254","https://www.lachambre.be/doc/CCRI/html/56/ic479x.html","Same hearing as 56020191C"
+"77","2026-12-24","Fluxys LNG","market consultation identifier","J20-2026-254","https://www.fluxys.com/nl/natural-gas-and-biomethane/empowering-you/customer-interactions/consultations---zeebrugge-lng/fluxys-belgium-market-consultation-77","Pending, not CREG approval; consultation 75 separate"
+"261218_auction_spot_slots_january_to_april_2027","2026-12-18","Fluxys LNG","official release slug","J20-2026-254","https://www.fluxys.com/nl/news/fluxys-lng/2026/261218_auction_spot_slots_january_to_april_2027","Provisional offers not awards or LNG deliveries"
+"Note 7.5","2024","Fluxys Belgium FY2024 annual report","note identifier","J20-2026-254","https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/finance/annualfinancialreport/en/2024_annualreport_fluxysbelgium_en.pdf#page=140","Prior services contract not supply or payment"
