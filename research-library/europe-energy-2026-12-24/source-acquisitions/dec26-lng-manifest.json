@@ -1,6 +1,13 @@
 {
   "retrieved_date": "2026-12-26",
-  "originals": [
+  "other_sources": [
+    {
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/46126.pdf?v=8514354687304939",
+      "stage": "cached issuer text; original returned 404; no hash",
+      "limit": "underlying chart/workbook not obtained"
+    }
+  ],
+  "sources": [
     {
       "path": "acer-2026-summer.pdf",
       "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-Monitoring-Report-Gas-summer-2026.pdf",
@@ -10,7 +17,11 @@
       "visually_reviewed": [
         16,
         23
-      ]
+      ],
+      "source_id": "EU-ACER-2026-SUMMER",
+      "title": "ACER: European gas markets – summer 2026",
+      "document_date": "2026-10-27",
+      "repository_path": "acer-2026-summer.pdf"
     },
     {
       "path": "eu-lng-faq-2026-08-24.pdf",
@@ -21,14 +32,11 @@
       "visually_reviewed": [
         2,
         3
-      ]
-    }
-  ],
-  "other_sources": [
-    {
-      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/46126.pdf?v=8514354687304939",
-      "stage": "cached issuer text; original returned 404; no hash",
-      "limit": "underlying chart/workbook not obtained"
+      ],
+      "source_id": "EU-LNG-FAQ-2026-08-24",
+      "title": "Commission: LNG import ban FAQ as of August 24, 2026",
+      "document_date": "2026-08-24",
+      "repository_path": "eu-lng-faq-2026-08-24.pdf"
     }
   ]
 }
