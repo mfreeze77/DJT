@@ -823,6 +823,43 @@ Until the ledger is complete, claims about which source “saved” Trump should
 
 ---
 
+# S31–S49 — Castle option, capital contribution and PIK source follow-up
+
+**Source type:** Original NJ Casino Control Commission quarterly returns (1995 and 1996), original Taj annual report preserved by Washington Post (1993), SEC FY2003 10-K; signed June 1995 option, June 1996 10-Q, July 1996 appellate opinion and FINRA firm report; buyer-side 1996 option/exercise, settlement and subsequent pageant interests through 2005.
+**Stable locations and exact page hashes:** [December 24 Castle source note](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md#original-source-register).
+
+## Supports
+- Corporate-reported USD 5M contribution for debt service, separately from purchase accounting.
+- Aggregate option consideration, exercise price and instrument face; conflicting note-interest values retained.
+- Later cancellation without payment and a same-name Hamilton Taj restructuring lead.
+- Buyer investment cash versus contractual consideration; senior creditor consent and downstream Miss Universe noncash interest transfers and corporate distribution.
+- Signed-contract seller, buyer, GP, signatory and trustee roles; non-additive six-extension schedule; distinct conditional negotiation and repurchase rights.
+
+## Does not support
+- A named originating bank or foreign beneficial investor, personal receipt, proven lot-by-lot PIK continuity, or identity of the two same-name Hamilton observations, LP-to-Limited succession, trustee payment, or automatic contingent payout.
+
+---
+
+# S50–S54 — signed Taj voting covenant and merger vintage reconciliation
+
+**Source type:** Five original SEC full submissions, inspected and hashed. [Exact source register and scoped evidence](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md#additional-exact-originals-retrieved).
+
+**Supports:** March 1994 proposal abandoned rather than completed; October 1995 executed Taj agreement identifies the same Bermuda Hamilton LP/GP/signing president as June Castle option (supersedes the earlier 1995 same-name-only limitation); separate aggregate covenant payment of USD 701,840; reported Class A sale without price; completed April 1996 aggregate merger consideration with discrepant election vintages, and 1991 origin of Class A/B creditor shares.
+
+**Does not support:** Original March 1994 signatory/lot acquisition, beneficial capital origin, identification of the later FINRA corporation as successor, bank or holder-specific remittance, fulfillment of contingent fee, criminality, or new Russia-linked cash. Source amounts and instrument face are not additive.
+
+---
+
+# S60–S71 — Castle proxy, parent-company vote, collateral and later Hamilton custody chronology
+
+**Source type:** Original SEC proxy versions, parent-company 10-Q and 8-K, Federal Register official waiting-period notices, Indiana Commission minutes, original ORIX/Goldman filings, and FINRA historical records; one explicitly identified press comparison. [Exact source pins and caveats](Tmanch_CH3_Dec24_Castle_Cash_and_PIK_Source_Note.md#dec-26-primary-proxy-vote-collateral-and-records-custody-chronology).
+
+**Supports:** revised cumulative option consideration, distinct valuation/debt/equity and modeled cash legs, actual common and Class B vote counts; signed collateral schedules and issuer/class certificate identifiers; distinct federal waiting-period stages, Indiana no-action review, and later 1997 asset-business succession and subsequent corporate names. Dated ORIX interests and NASD docket references are scoped, not a current or 1995 owner register.
+
+**Does not support:** separate unaffiliated voter tallies, exact warrant-agent settlement, personal-creditor release amounts, new Russia-linked flows, bank-traced capital origin, acquisition price for Goldman asset transfer, or legal continuity of the earlier Hamilton LP with later entities. No cash totals from valuation or collateral; original issuer-reported closing amount retained.
+
+---
+
 ## Related files
 
 - [Main Chapter 3](Tmanch_CH3.md)
