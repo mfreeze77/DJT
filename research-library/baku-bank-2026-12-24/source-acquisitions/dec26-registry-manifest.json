@@ -2,7 +2,6 @@
   "retrieved_date": "2026-12-26",
   "sources": [
     {
-      "id": "BAKU-BANK-S67",
       "path": "az-2016-training.pdf",
       "url": "https://tedris.taxes.gov.az/assets/upload/files/3.Modul-Kommersiya%20qurumlar%C4%B1n%C4%B1n%20d%C3%B6vl%C9%99t%20qeydiyyat%C4%B1n%C4%B1n%20l%C9%99%C4%9Fvi.pdf",
       "sha256": "865a976ed0a539e900773bf3801442142cf04c70fbc62931a00333d58ebdeb02",
@@ -12,10 +11,14 @@
         5,
         6,
         7
-      ]
+      ],
+      "source_id": "BAKU-REGISTRY-PDF-2016",
+      "title": "Azerbaijan Tax Ministry training: registration cancellation",
+      "document_date": "2016",
+      "repository_path": "az-2016-training.pdf",
+      "crosswalk_source_id": "BAKU-BANK-S67"
     },
     {
-      "id": "BAKU-BANK-S68",
       "path": "az-service-standards.pdf",
       "url": "https://taxes.gov.az/files/2/xidmetler/Vahid_standartlar.pdf",
       "sha256": "21e36f683cce4bb8e8e4b6aea122d9a05246f900b5a41d9a7d1152f69caa773b",
@@ -24,10 +27,14 @@
       "reviewed_physical_pages": [
         72,
         73
-      ]
+      ],
+      "source_id": "BAKU-REGISTRY-STANDARDS-2020",
+      "title": "Azerbaijan Tax Service: uniform service standards",
+      "document_date": "2020-10-23",
+      "repository_path": "az-service-standards.pdf",
+      "crosswalk_source_id": "BAKU-BANK-S68"
     },
     {
-      "id": "BAKU-BANK-S69",
       "path": "az-antimonopoly-law-526.pdf",
       "url": "https://azstand.gov.az/upload/files/526%20Antiinhisar%20f%C9%99aliyy%C9%99ti%20haqq%C4%B1nda.pdf",
       "sha256": "02a598f17122e024d868e29c6f53727bc6aead55c3dd950d3c782530818c4f31",
@@ -36,7 +43,12 @@
       "reviewed_physical_pages": [
         6,
         7
-      ]
+      ],
+      "source_id": "BAKU-REGISTRY-COMPETITION-526",
+      "title": "Azerbaijan Anti-monopoly Activity Law No. 526 (2019 copy)",
+      "document_date": "1993-03-04",
+      "repository_path": "az-antimonopoly-law-526.pdf",
+      "crosswalk_source_id": "BAKU-BANK-S69"
     }
   ],
   "limitations": "Original public government PDFs, targeted visual review. Not event-specific company filings, no money promotion."
