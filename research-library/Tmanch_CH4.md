@@ -125,6 +125,8 @@ Source: [FL Group, “Investment of $50m in US-based real estate development pro
 
 **December 27, 2026 evidence extension:** [FL Group's Icelandic issuer disclosures, parliamentary banking inquiry and creditor composition crosswalk](bayrock-flgroup-2026-12-27/README.md) distinguish the existing USD 50 million portfolio from Midtown's separate 30%→40% joint stake, bank stock financing and later group-level credit. These supply documented lenders, a Holdco board-role reference and dated financing decisions, not a project-level allocation, Trump receipt or verified Russian provenance.
 
+**Further dated issuer evidence:** The [June 28, 2007 signed registration and March 31, 2008 securities note follow-up](bayrock-flgroup-2026-12-27/README.md#december-27-evening-follow-up-the-investors-dated-ownership-and-nominee-records) establishes issuer-reported 100% ownership of FLG Property I, LLC and identifies three March 2008 nominee registry positions totaling 22.731824% of issued shares. Registered holdings, forward-adjusted rights, other securities investments and actual RF-013 remitters remain different evidentiary questions.
+
 The 2016 Kriss opinion records materially different allegations concerning the transaction:
 
 - Bayrock projected approximately $227.5 million in profits from four entities;
