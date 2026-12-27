@@ -1,0 +1,37 @@
+{
+  "retrieved_date": "2026-12-27",
+  "sources": [
+    {
+      "source_id": "FL-ORIGINAL-Q2-2007-IS",
+      "title": "Q2 Icelandic press release physical pp1,4,5",
+      "url": "https://attachment.news.eu.nasdaq.com/aaa621ca59fc64199570f4dfb10043ea3",
+      "document_date": "2007-08-01",
+      "repository_path": "q2-2007-icelandic.pdf",
+      "sha256": "e8f72ea83c8d362379f2e2818ae545761e13ab6c25a27df301b11db71a810488",
+      "bytes": 64448,
+      "crosswalk_source_id": "FL-S02",
+      "path": "q2-2007-icelandic.pdf",
+      "physical_pages": 9,
+      "reviewed_physical_pages": [
+        1,
+        5
+      ]
+    },
+    {
+      "source_id": "FL-ORIGINAL-COMPOSITION-2009",
+      "title": "Creditors composition announcement, p1",
+      "url": "https://attachment.news.eu.nasdaq.com/a1d1b832f66b8d9efe8b90904dff500ff",
+      "document_date": "2009-04-03",
+      "repository_path": "stodir-composition-2009.pdf",
+      "sha256": "9bfa18d4ffc24a9247fedd9f69e946d613e9abd89402e021c74438c5cecab636",
+      "bytes": 74669,
+      "crosswalk_source_id": "FL-S07",
+      "path": "stodir-composition-2009.pdf",
+      "physical_pages": 1,
+      "reviewed_physical_pages": [
+        1
+      ]
+    }
+  ],
+  "limitations": "Complete issuer PDF bytes; targeted page review; not individual loan agreements or bank transfers."
+}

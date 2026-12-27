@@ -123,6 +123,8 @@ The announcement says the investment would be funded with equity and debt, ident
 
 Source: [FL Group, “Investment of $50m in US-based real estate development projects”](https://www.globenewswire.com/news-release/2007/05/22/96900/0/en/investment-of-50m-in-us-based-real-estate-development-projects.html).
 
+**December 27, 2026 evidence extension:** [FL Group's Icelandic issuer disclosures, parliamentary banking inquiry and creditor composition crosswalk](bayrock-flgroup-2026-12-27/README.md) distinguish the existing USD 50 million portfolio from Midtown's separate 30%→40% joint stake, bank stock financing and later group-level credit. These supply documented lenders, a Holdco board-role reference and dated financing decisions, not a project-level allocation, Trump receipt or verified Russian provenance.
+
 The 2016 Kriss opinion records materially different allegations concerning the transaction:
 
 - Bayrock projected approximately $227.5 million in profits from four entities;
