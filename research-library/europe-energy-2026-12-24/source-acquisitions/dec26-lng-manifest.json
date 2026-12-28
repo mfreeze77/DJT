@@ -1,0 +1,42 @@
+{
+  "retrieved_date": "2026-12-26",
+  "other_sources": [
+    {
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/46126.pdf?v=8514354687304939",
+      "stage": "cached issuer text; original returned 404; no hash",
+      "limit": "underlying chart/workbook not obtained"
+    }
+  ],
+  "sources": [
+    {
+      "path": "acer-2026-summer.pdf",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-Monitoring-Report-Gas-summer-2026.pdf",
+      "sha256": "45905bc0c6cb76d7be75f4812454e75513334997bc5218bdaeb5e48275781658",
+      "bytes": 4357247,
+      "physical_pages": 37,
+      "visually_reviewed": [
+        16,
+        23
+      ],
+      "source_id": "EU-ACER-2026-SUMMER",
+      "title": "ACER: European gas markets – summer 2026",
+      "document_date": "2026-10-27",
+      "repository_path": "acer-2026-summer.pdf"
+    },
+    {
+      "path": "eu-lng-faq-2026-08-24.pdf",
+      "url": "https://finance.ec.europa.eu/document/download/866a5445-c9b5-4aa7-91db-5465fa250826_en?filename=faqs-sanctions-russia-lng-import-ban_en.pdf",
+      "sha256": "cd7638b6aa19cc87530bf4b3297e5b0b508490a02ea57dc3887cfbe38ead1500",
+      "bytes": 248491,
+      "physical_pages": 3,
+      "visually_reviewed": [
+        2,
+        3
+      ],
+      "source_id": "EU-LNG-FAQ-2026-08-24",
+      "title": "Commission: LNG import ban FAQ as of August 24, 2026",
+      "document_date": "2026-08-24",
+      "repository_path": "eu-lng-faq-2026-08-24.pdf"
+    }
+  ]
+}

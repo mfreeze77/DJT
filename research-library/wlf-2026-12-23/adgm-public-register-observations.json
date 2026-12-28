@@ -1,0 +1,246 @@
+{
+  "capture_date": "2026-12-23",
+  "publisher": "Abu Dhabi Global Market Registration Authority",
+  "method": "Unauthenticated public company register; search All Entities; one result for each of StringZ and Aryam Investment 1; expanded result, General Details and Filings sections inspected. Dates shown DD/MM/YYYY, confirmed by days >12; displayed clock times preserved without timezone assumption. No underlying filed instrument or owners shown.",
+  "sources": [
+    {
+      "source_id": "WLF-ADGM-001",
+      "title": "ARYAM INVESTMENT 1 SPV RSC LTD, entity 24103",
+      "url": "https://newreg.adgm.com/s/public-registrar?entityid=001J800000AX5bsIAD"
+    },
+    {
+      "source_id": "WLF-ADGM-002",
+      "title": "STRINGZ HOLDING RSC LTD, entity 28740",
+      "url": "https://newreg.adgm.com/s/public-registrar?entityid=001NM00000Fc5CjYAJ"
+    }
+  ],
+  "observations": [
+    {
+      "id": "WLF-ADGM-ARYAM",
+      "source_ids": [
+        "WLF-ADGM-001"
+      ],
+      "description": "Distinct UAE company candidate for reported Aryam investment; no verified join to Delaware vehicle or beneficial owner.",
+      "entity_name": "ARYAM INVESTMENT 1 SPV RSC LTD",
+      "registration_number": "24103",
+      "event_date": "2024-12-17",
+      "registered_address_at_capture": "Sub-Unit 1 of the Unit 4, Level 8, Al Sarab Tower, Abu Dhabi Global Market Square, Abu Dhabi, Al Maryah Island, United Arab Emirates",
+      "entity_type": "Restricted Scope Company",
+      "classification": "Special Purpose Vehicle",
+      "business_activity_type": "Non-Financial (Category B)",
+      "entity_status": "Registered",
+      "license_status": "Licensed",
+      "license_expiry": "2027-12-16",
+      "confirmation_statement_last_filed": "2026-12-21",
+      "accounting_reference_date": "2025-12-31",
+      "corporate_service_provider_as_displayed": "-",
+      "filings": [
+        {
+          "event_date": "2026-12-21",
+          "submitted_as_displayed": "21/12/2026, 00:16",
+          "registered_as_displayed": "21/12/2026, 00:16",
+          "description": "Confirmation Statement",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-12-21",
+          "submitted_as_displayed": "21/12/2026, 00:16",
+          "registered_as_displayed": "21/12/2026, 00:16",
+          "description": "Data Protection Annual Renewal",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-12-21",
+          "submitted_as_displayed": "21/12/2026, 00:16",
+          "registered_as_displayed": "21/12/2026, 00:16",
+          "description": "Commercial License Renewal",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-12-21",
+          "submitted_as_displayed": "18/12/2026, 07:27",
+          "registered_as_displayed": "21/12/2026, 00:02",
+          "description": "Change of Registered Office Address",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-07-01",
+          "submitted_as_displayed": "01/07/2026, 05:19",
+          "registered_as_displayed": "01/07/2026, 05:20",
+          "description": "Corporate Services",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-07-01",
+          "submitted_as_displayed": "01/07/2026, 05:16",
+          "registered_as_displayed": "01/07/2026, 05:16",
+          "description": "Amendment of Articles for Company",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-02-10",
+          "submitted_as_displayed": "10/02/2026, 02:21",
+          "registered_as_displayed": "10/02/2026, 04:37",
+          "description": "Change of Registered Office Address",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-12-24",
+          "submitted_as_displayed": "24/12/2025, 02:27",
+          "registered_as_displayed": "24/12/2025, 02:27",
+          "description": "Data Protection Annual Renewal",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-12-24",
+          "submitted_as_displayed": "24/12/2025, 02:23",
+          "registered_as_displayed": "24/12/2025, 02:23",
+          "description": "Commercial License Renewal",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-12-24",
+          "submitted_as_displayed": "24/12/2025, 02:19",
+          "registered_as_displayed": "24/12/2025, 02:20",
+          "description": "Confirmation Statement",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-12-23",
+          "submitted_as_displayed": "23/12/2025, 01:12",
+          "registered_as_displayed": "23/12/2025, 05:05",
+          "description": "Change of Registered Office Address",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-07-21",
+          "submitted_as_displayed": "21/07/2025, 02:22",
+          "registered_as_displayed": "21/07/2025, 02:22",
+          "description": "Corporate Services",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-07-21",
+          "submitted_as_displayed": "16/07/2025, 03:25",
+          "registered_as_displayed": "21/07/2025, 01:58",
+          "description": "Allotment/Transfer of Shares and Change of Shareholders/Cell Members/Non Cell Members Details",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2024-12-17",
+          "submitted_as_displayed": "17/12/2024, 02:13",
+          "registered_as_displayed": "17/12/2024, 02:14",
+          "description": "Corporate Services",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2024-12-17",
+          "submitted_as_displayed": "16/12/2024, 08:25",
+          "registered_as_displayed": "17/12/2024, 01:59",
+          "description": "Notice of Data Protection",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2024-12-17",
+          "submitted_as_displayed": "16/12/2024, 08:25",
+          "registered_as_displayed": "17/12/2024, 01:59",
+          "description": "Incorporate a Restricted Scope Company as an SPV",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2024-12-17",
+          "submitted_as_displayed": "16/12/2024, 08:25",
+          "registered_as_displayed": "17/12/2024, 01:59",
+          "description": "Notice of Beneficial Owners",
+          "status_as_displayed": "Approved"
+        }
+      ]
+    },
+    {
+      "id": "WLF-ADGM-STRINGZ",
+      "source_ids": [
+        "WLF-ADGM-002"
+      ],
+      "description": "Distinct UAE company candidate for separately reported StringZ bank holding; OCC names a Delaware LLC, not this UAE legal entity.",
+      "entity_name": "STRINGZ HOLDING RSC LTD",
+      "registration_number": "28740",
+      "event_date": "2025-06-04",
+      "registered_address_at_capture": "Sub-Unit 1 of the Unit 4, Level 8, Al Sarab Tower, Abu Dhabi Global Market Square, Abu Dhabi, Al Maryah Island, United Arab Emirates",
+      "entity_type": "Restricted Scope Company",
+      "classification": "Special Purpose Vehicle",
+      "business_activity_type": "Non-Financial (Category B)",
+      "entity_status": "Registered",
+      "license_status": "Licensed",
+      "license_expiry": "2027-06-03",
+      "confirmation_statement_last_filed": "2026-06-18",
+      "accounting_reference_date": "2025-12-31",
+      "corporate_service_provider_as_displayed": "-",
+      "filings": [
+        {
+          "event_date": "2026-06-18",
+          "submitted_as_displayed": "18/06/2026, 03:27",
+          "registered_as_displayed": "18/06/2026, 03:27",
+          "description": "Confirmation Statement",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-06-18",
+          "submitted_as_displayed": "18/06/2026, 03:27",
+          "registered_as_displayed": "18/06/2026, 03:27",
+          "description": "Data Protection Annual Renewal",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2026-06-18",
+          "submitted_as_displayed": "18/06/2026, 03:27",
+          "registered_as_displayed": "18/06/2026, 03:27",
+          "description": "Commercial License Renewal",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-07-17",
+          "submitted_as_displayed": "17/07/2025, 00:13",
+          "registered_as_displayed": "17/07/2025, 00:13",
+          "description": "Corporate Services",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-07-16",
+          "submitted_as_displayed": "16/07/2025, 08:05",
+          "registered_as_displayed": "16/07/2025, 11:12",
+          "description": "Allotment/Transfer of Shares and Change of Shareholders/Cell Members/Non Cell Members Details",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-06-04",
+          "submitted_as_displayed": "04/06/2025, 08:32",
+          "registered_as_displayed": "04/06/2025, 08:33",
+          "description": "Corporate Services",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-06-04",
+          "submitted_as_displayed": "04/06/2025, 06:28",
+          "registered_as_displayed": "04/06/2025, 08:19",
+          "description": "Notice of Data Protection",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-06-04",
+          "submitted_as_displayed": "04/06/2025, 06:28",
+          "registered_as_displayed": "04/06/2025, 08:19",
+          "description": "Incorporate a Restricted Scope Company as an SPV",
+          "status_as_displayed": "Approved"
+        },
+        {
+          "event_date": "2025-06-04",
+          "submitted_as_displayed": "04/06/2025, 06:28",
+          "registered_as_displayed": "04/06/2025, 08:19",
+          "description": "Notice of Beneficial Owners",
+          "status_as_displayed": "Approved"
+        }
+      ]
+    }
+  ],
+  "limitations": "Both entities share the exact registered office at time of retrieval, and share-related notice submissions dated July 16, 2025; identity, common owner, transaction between them, exact prior address or amounts are not established. Notices identify filing type only and approval of registration, not underlying ownership or WLF equity transfer. No post-Dec.21 Aryam filing listed; no Dec.23 transfer document or trust deed acquired."
+}

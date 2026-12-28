@@ -1,0 +1,29 @@
+{
+  "description": "Public primary documents previously cited in the research, now retained as original source bytes. These do not establish execution of the December 23 reported charity transfer.",
+  "sources": [
+    {
+      "source_id": "WLF-ACQ-2026-001",
+      "title": "OCC Corporate Decision 1385 and executed passivity commitments",
+      "url": "https://occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf",
+      "document_date": "2026-08-14",
+      "retrieved_utc": "2026-12-23",
+      "locator": "pp.4–6,12,16–17; earlier GEN-OCC-S006 source reference; material-change clause and StringZ separate bank investment",
+      "repository_path": "OCC-CD1385-2026-08-14.pdf",
+      "bytes": 819981,
+      "sha256": "fe8bebe9763985318cf8e3f418b54bd3b4f437245a4096cdd147f80760219d53",
+      "git_blob_sha": "ae6f68f7242c9e74f8f557284dd6701c631098d7"
+    },
+    {
+      "source_id": "PSI-CRYPTO-NOV5-S002",
+      "title": "Senate PSI renewed World Liberty records request with attached original May 2025 request",
+      "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-11-05_letter_from_sen_richard_blumenthal_to_world_liberty_financial.pdf",
+      "document_date": "2026-11-05",
+      "retrieved_utc": "2026-12-23",
+      "locator": "p.1; Jan. 4 2027 voluntary production deadline; not a subpoena or proof of response",
+      "repository_path": "PSI-2026-11-05-WLF-letter.pdf",
+      "bytes": 1053061,
+      "sha256": "8ce5d152763b64935a5ac9338c6e7e43a3480c1e51c4e1873c740155efd24349",
+      "git_blob_sha": "3e7b448fef0a707faae48a301485d8e0f50defdd"
+    }
+  ]
+}
