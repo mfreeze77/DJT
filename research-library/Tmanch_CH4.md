@@ -127,6 +127,8 @@ Source: [FL Group, “Investment of $50m in US-based real estate development pro
 
 **Further dated issuer evidence:** The [June 28, 2007 signed registration and March 31, 2008 securities note follow-up](bayrock-flgroup-2026-12-27/README.md#december-27-evening-follow-up-the-investors-dated-ownership-and-nominee-records) establishes issuer-reported 100% ownership of FLG Property I, LLC and identifies three March 2008 nominee registry positions totaling 22.731824% of issued shares. Registered holdings, forward-adjusted rights, other securities investments and actual RF-013 remitters remain different evidentiary questions.
 
+**September 2007 and audited year-end evidence:** [The original share prospectus and audit](bayrock-flgroup-2026-12-27/README.md#december-28-follow-up-september-share-prospectus-and-year-end-audited-subsidiaries) disclose group funding geography (55% UK, 29% Iceland, 16% other European categories), identify Glitnir's reciprocal shareholding/manager role, and distinguish the US holding-company names and year-end stakes from the underlying projects. Midtown cash financing does not establish the source of the four-project $50M or beneficial-owner nationality.
+
 The 2016 Kriss opinion records materially different allegations concerning the transaction:
 
 - Bayrock projected approximately $227.5 million in profits from four entities;
